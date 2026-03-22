@@ -23,8 +23,15 @@ const VideoCard = ({ video }) => {
         
         {/* Progress Overlay */}
         {isCompleted && (
-          <div className="absolute top-3 right-3 bg-green-500/90 text-white p-1.5 rounded-full shadow-lg backdrop-blur-sm animate-pulse-slow">
+          <div className="absolute top-3 right-3 bg-green-500/90 text-white p-1.5 rounded-full shadow-lg backdrop-blur-sm animate-pulse-slow z-10">
             <CheckCircle className="w-5 h-5" />
+          </div>
+        )}
+
+        {/* Category Badge */}
+        {video.presentation?.category && (
+          <div className="absolute top-3 left-3 bg-slate-900/80 backdrop-blur-md text-primary-400 text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-lg border border-slate-700/50 z-10">
+            {video.presentation.category}
           </div>
         )}
 
@@ -59,7 +66,7 @@ const VideoCard = ({ video }) => {
         </div>
 
         <p className="text-slate-400 text-sm mb-6 line-clamp-3 leading-relaxed">
-          {video.summary}
+          {video.summary || video.presentation?.problem_statement}
         </p>
 
         <div className="mt-auto flex items-center justify-between gap-3 pt-4 border-t border-slate-800/50">

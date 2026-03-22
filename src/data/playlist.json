@@ -2,885 +2,2827 @@
   "videos": [
     {
       "id": "qgdN-CA_AzY",
-      "title": "\ufeffAnnouncement: Multiverse of 100+ Data Science Project Series",
+      "title": "﻿Announcement: Multiverse of 100+ Data Science Project Series",
       "youtube_url": "https://www.youtube.com/embed/qgdN-CA_AzY",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series",
-      "summary": "Hands-on project: \ufeffAnnouncement: Multiverse of 100+ Data Science Project Series. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/qgdN-CA_AzY/maxresdefault.jpg"
+      "summary": "Hands-on project: ﻿Announcement: Multiverse of 100+ Data Science Project Series. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "thumbnail": "https://img.youtube.com/vi/qgdN-CA_AzY/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Multiverse of 100+ Data Science Projects",
+        "problem_statement": "Aspiring data scientists lack structured, hands-on project experience to build portfolio-ready skills.",
+        "objective": "Launch a comprehensive project series covering 100+ real-world Data Science, ML, and AI projects for learners at all levels.",
+        "tech_stack": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "NLP",
+          "Computer Vision"
+        ],
+        "methodology": "Curated end-to-end project walkthroughs covering data preprocessing, model building, evaluation, and deployment.",
+        "key_outcomes": [
+          "100+ hands-on projects",
+          "Covers beginner to advanced levels",
+          "Industry-relevant topics",
+          "Open-source GitHub repository"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=qgdN-CA_AzY",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Series Overview"
+      }
     },
     {
       "id": "AqCFRadp38I",
       "title": "Project 01: Text Emotion Classification Using Python | KNOWLEDGE DOCTOR",
       "youtube_url": "https://www.youtube.com/embed/AqCFRadp38I",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Text%20Emotions%20Classification",
-      "summary": "Hands-on project: Project 01: Text Emotion Classification Using Python | KNOWLEDGE DOCTOR. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/AqCFRadp38I/maxresdefault.jpg"
+      "summary": "Hands-on project: Project 01: Text Emotion Classification Using Python | KNOWLEDGE DOCTOR.",
+      "thumbnail": "https://img.youtube.com/vi/AqCFRadp38I/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Text Emotion Classification Using Python",
+        "problem_statement": "Automating the understanding of human emotions in textual data is critical for mental health apps, customer feedback, and social media analysis.",
+        "objective": "Build a machine learning model that accurately classifies emotions (joy, anger, sadness, fear, etc.) from raw text input.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "NLTK",
+          "Pandas",
+          "Streamlit"
+        ],
+        "methodology": "Text preprocessing (tokenization, stopword removal, TF-IDF vectorization) followed by training a classification model on labeled emotion datasets.",
+        "key_outcomes": [
+          "Multi-class emotion classifier",
+          "Deployed as interactive web app",
+          "Achieved high classification accuracy",
+          "Real-time prediction interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=AqCFRadp38I",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Text Classification"
+      }
     },
     {
       "id": "Nsw45WJNvqs",
-      "title": "Project 02 : Book Recommendations System Using Python",
+      "title": "Project 02: Book Recommendations System Using Python",
       "youtube_url": "https://www.youtube.com/embed/Nsw45WJNvqs",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Book%20Recommendations%20System",
-      "summary": "Hands-on project: Project 02 : Book Recommendations System Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/Nsw45WJNvqs/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/Nsw45WJNvqs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Book Recommendation System Using Python",
+        "problem_statement": "Readers struggle to discover books matching their preferences in vast digital libraries.",
+        "objective": "Develop a content-based and collaborative filtering book recommendation engine.",
+        "tech_stack": [
+          "Python",
+          "Pandas",
+          "Scikit-learn",
+          "Cosine Similarity",
+          "Streamlit"
+        ],
+        "methodology": "Collaborative filtering using user-item interaction matrices combined with content-based filtering on book metadata.",
+        "key_outcomes": [
+          "Personalized book recommendations",
+          "Interactive recommendation UI",
+          "Handles cold-start with popularity-based fallback",
+          "Scalable design"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=Nsw45WJNvqs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Recommendation System"
+      }
     },
     {
       "id": "C3fr3UMgLDo",
       "title": "Project 03: Online Payment Fraud Detection Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/C3fr3UMgLDo",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Online%20Payments%20Fraud%20Detection",
-      "summary": "Hands-on project: Project 03: Online Payment Fraud Detection Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/C3fr3UMgLDo/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/C3fr3UMgLDo/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Online Payment Fraud Detection Using ML",
+        "problem_statement": "Online payment fraud causes billions in losses annually; manual detection is too slow and inaccurate.",
+        "objective": "Build a machine learning pipeline to detect fraudulent transactions in real-time from imbalanced datasets.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "SMOTE",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "methodology": "Exploratory data analysis on transaction data, handling class imbalance via SMOTE, feature engineering, and training ensemble classifiers.",
+        "key_outcomes": [
+          "High precision fraud detection model",
+          "Handles severe class imbalance",
+          "ROC-AUC optimized pipeline",
+          "Real-time scoring capability"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=C3fr3UMgLDo",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Anomaly Detection / Finance"
+      }
     },
     {
       "id": "fVDOlz4gHDI",
       "title": "Project 04: End to End Chatbot Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/fVDOlz4gHDI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
-      "summary": "Hands-on project: Project 04: End to End Chatbot Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/fVDOlz4gHDI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/fVDOlz4gHDI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "End-to-End Chatbot Using Machine Learning",
+        "problem_statement": "Businesses need intelligent, context-aware chatbots without relying on expensive third-party APIs.",
+        "objective": "Build a fully functional NLP-based chatbot from scratch using intent classification and entity extraction.",
+        "tech_stack": [
+          "Python",
+          "NLTK",
+          "TensorFlow/Keras",
+          "Flask",
+          "JSON intents"
+        ],
+        "methodology": "Intent recognition using neural network classifier trained on custom intents, response generation via pattern matching and retrieval.",
+        "key_outcomes": [
+          "Custom domain chatbot",
+          "Intent classification accuracy > 90%",
+          "Deployed as Flask web application",
+          "Extendable intent schema"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=fVDOlz4gHDI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Conversational AI"
+      }
     },
     {
       "id": "l68p7QTo2EM",
       "title": "Project 05: TikTok Review Sentiment Analysis Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/l68p7QTo2EM",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Tiktok%20Reviews%20Sentimental%20Analysis",
-      "summary": "Hands-on project: Project 05: TikTok Review Sentiment Analysis Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/l68p7QTo2EM/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/l68p7QTo2EM/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "TikTok Review Sentiment Analysis Using ML",
+        "problem_statement": "Social media platforms generate millions of user reviews; manual sentiment analysis is infeasible at scale.",
+        "objective": "Classify TikTok app reviews as positive, negative, or neutral using machine learning techniques.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "NLTK",
+          "Pandas",
+          "WordCloud",
+          "Matplotlib"
+        ],
+        "methodology": "Scraped/collected TikTok reviews, applied NLP preprocessing, trained multiple classifiers (Naive Bayes, Logistic Regression, SVM), selected best model.",
+        "key_outcomes": [
+          "Tri-class sentiment classifier",
+          "Visualized sentiment distributions",
+          "Identified key positive/negative themes",
+          "Model comparison dashboard"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=l68p7QTo2EM",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Sentiment Analysis"
+      }
     },
     {
       "id": "MfmpRHmJKmQ",
       "title": "Project 06: Heart Disease Prediction Using Python & Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/MfmpRHmJKmQ",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Heart%20Disease%20Prediction",
-      "summary": "Hands-on project: Project 06: Heart Disease Prediction Using Python & Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/MfmpRHmJKmQ/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/MfmpRHmJKmQ/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Heart Disease Prediction Using Python & ML",
+        "problem_statement": "Heart disease is a leading cause of death globally; early prediction can enable preventive interventions.",
+        "objective": "Develop a machine learning model to predict the likelihood of heart disease based on clinical features.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Pandas",
+          "Seaborn",
+          "Logistic Regression",
+          "Random Forest"
+        ],
+        "methodology": "Feature analysis on Cleveland Heart Disease dataset, correlation heatmaps, model training with cross-validation, hyperparameter tuning.",
+        "key_outcomes": [
+          "Achieved ~85% accuracy",
+          "Identified top risk factors",
+          "Interactive prediction web app",
+          "Clinical feature importance analysis"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=MfmpRHmJKmQ",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Predictive Modeling"
+      }
     },
     {
       "id": "e-I_G9QhHTA",
       "title": "Project 07: Hybrid Recommendation System Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/e-I_G9QhHTA",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Hybrid%20Recommendation%20System%20using%20Python",
-      "summary": "Hands-on project: Project 07: Hybrid Recommendation System Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/e-I_G9QhHTA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/e-I_G9QhHTA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Hybrid Recommendation System Using ML",
+        "problem_statement": "Pure collaborative or content-based filtering each have limitations; hybrid approaches offer superior recommendations.",
+        "objective": "Build a hybrid recommendation engine combining collaborative and content-based filtering for improved accuracy.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Surprise Library",
+          "Pandas",
+          "Cosine Similarity"
+        ],
+        "methodology": "Matrix factorization for collaborative filtering, TF-IDF for content features, weighted hybrid scoring to merge both signals.",
+        "key_outcomes": [
+          "Hybrid recommendation engine",
+          "Overcomes cold-start problem",
+          "Personalized outputs",
+          "Benchmarked against individual methods"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=e-I_G9QhHTA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Recommendation System"
+      }
     },
     {
       "id": "z7PPn6hfXIU",
       "title": "Project 08: Generate Human Faces Using GAN's | Tensorflow | Keras | Python",
       "youtube_url": "https://www.youtube.com/embed/z7PPn6hfXIU",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Generate%20Face%20Using%20GANs",
-      "summary": "Hands-on project: Project 08: Generate Human Faces Using GAN's | Tensorflow | Keras | Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/z7PPn6hfXIU/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/z7PPn6hfXIU/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Generate Human Faces Using GANs",
+        "problem_statement": "Synthetic face generation has applications in privacy-preserving datasets, entertainment, and design.",
+        "objective": "Implement a Generative Adversarial Network (GAN) to generate realistic human faces from random noise.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "NumPy",
+          "Matplotlib",
+          "CelebA Dataset"
+        ],
+        "methodology": "DCGAN architecture with convolutional generator and discriminator, trained on CelebA facial dataset with progressive loss monitoring.",
+        "key_outcomes": [
+          "Realistic synthetic face generation",
+          "Stable training via DCGAN",
+          "Visual quality progression over epochs",
+          "Latent space interpolation demo"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=z7PPn6hfXIU",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / Generative AI"
+      }
     },
     {
       "id": "RhF15Fx9U14",
       "title": "Project 09: Parkinson's Disease Detection Using Python",
       "youtube_url": "https://www.youtube.com/embed/RhF15Fx9U14",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Parkinson's%20Disease%20Detection",
-      "summary": "Hands-on project: Project 09: Parkinson's Disease Detection Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/RhF15Fx9U14/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/RhF15Fx9U14/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Parkinson's Disease Detection Using Python",
+        "problem_statement": "Early detection of Parkinson's disease from biomedical voice measurements can improve treatment outcomes.",
+        "objective": "Classify patients as Parkinson's-positive or negative from vocal feature measurements using ML.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "SVM",
+          "Pandas",
+          "StandardScaler"
+        ],
+        "methodology": "Feature selection from the UCI Parkinson's dataset, normalization, SVM classifier with RBF kernel, cross-validation evaluation.",
+        "key_outcomes": [
+          "~94% classification accuracy",
+          "Identified key vocal biomarkers",
+          "Binary disease classifier",
+          "Minimal feature set for efficiency"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=RhF15Fx9U14",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Medical AI"
+      }
     },
     {
       "id": "1vtdmG3YKVk",
       "title": "Advance Project 10: Diabetes Prediction Using Python | Machine Learning | KNOWLEDGE DOCTOR",
       "youtube_url": "https://www.youtube.com/embed/1vtdmG3YKVk",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Diabetes%20Prediction%20Using%20ML",
-      "summary": "Hands-on project: Advance Project 10: Diabetes Prediction Using Python | Machine Learning | KNOWLEDGE DOCTOR. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/1vtdmG3YKVk/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/1vtdmG3YKVk/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Diabetes Prediction Using Python & ML",
+        "problem_statement": "Diabetes affects 500M+ people globally; early prediction enables lifestyle intervention before full onset.",
+        "objective": "Build a predictive model to detect diabetes risk from clinical diagnostic measurements.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "SVM",
+          "Streamlit",
+          "Pandas",
+          "PIMA Dataset"
+        ],
+        "methodology": "Data preprocessing on PIMA Indians Diabetes dataset, SVM with standardized features, accuracy evaluation, Streamlit deployment.",
+        "key_outcomes": [
+          "78%+ prediction accuracy",
+          "Deployed as web application",
+          "Reproducible ML pipeline",
+          "Key diagnostic feature insights"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=1vtdmG3YKVk",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Predictive Modeling"
+      }
     },
     {
       "id": "WpCoZtC9nnI",
       "title": "Advance Project 11: Breast Cancer Classification Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/WpCoZtC9nnI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Breast%20Cancer%20Prediction%20Using%20ML",
-      "summary": "Hands-on project: Advance Project 11: Breast Cancer Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/WpCoZtC9nnI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/WpCoZtC9nnI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Breast Cancer Classification Using ML",
+        "problem_statement": "Accurate and early breast cancer classification reduces mortality by enabling timely medical intervention.",
+        "objective": "Classify breast tumors as malignant or benign using ML on the Wisconsin Breast Cancer dataset.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Logistic Regression",
+          "Random Forest",
+          "Seaborn"
+        ],
+        "methodology": "Feature correlation analysis, model comparison (Logistic Regression, SVM, Random Forest), confusion matrix and ROC evaluation.",
+        "key_outcomes": [
+          "95%+ classification accuracy",
+          "Malignant vs. benign detection",
+          "Feature importance visualization",
+          "Clinical decision support tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=WpCoZtC9nnI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Medical AI"
+      }
     },
     {
       "id": "GoY6xFlcg4o",
       "title": "Advance Project 12: Liver Disease Classification Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/GoY6xFlcg4o",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Liver%20Disease%20Prediction%20Using%20ML",
-      "summary": "Hands-on project: Advance Project 12: Liver Disease Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/GoY6xFlcg4o/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/GoY6xFlcg4o/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Liver Disease Classification Using ML",
+        "problem_statement": "Liver disease detection requires costly lab tests; ML can enable low-cost early screening.",
+        "objective": "Predict liver disease presence from blood test parameters using classification algorithms.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "methodology": "EDA on Indian Liver Patient dataset, handling class imbalance, feature selection, ensemble model training and evaluation.",
+        "key_outcomes": [
+          "Accurate liver disease predictor",
+          "Reduced false-negative rate",
+          "Feature importance ranking",
+          "Deployable screening tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=GoY6xFlcg4o",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Medical AI"
+      }
     },
     {
       "id": "TVDQWE6NNw4",
       "title": "Advance Project 13: Kidney Disease Classification Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/TVDQWE6NNw4",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Kidney%20Disease%20Prediction%20Using%20ML",
-      "summary": "Hands-on project: Advance Project 13: Kidney Disease Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/TVDQWE6NNw4/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/TVDQWE6NNw4/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Kidney Disease Classification Using ML",
+        "problem_statement": "Chronic kidney disease often goes undiagnosed until advanced stages; early ML-based detection is life-saving.",
+        "objective": "Classify chronic kidney disease presence from clinical attributes using machine learning.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Random Forest",
+          "Pandas",
+          "Imputation techniques"
+        ],
+        "methodology": "Missing value imputation, label encoding of categorical features, Random Forest training with feature importance analysis.",
+        "key_outcomes": [
+          "99% classification accuracy",
+          "Robust missing-data handling",
+          "Top predictive biomarkers identified",
+          "Web app deployment"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=TVDQWE6NNw4",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Medical AI"
+      }
     },
     {
       "id": "-zmBMxpNDqQ",
       "title": "Advance DL Project 15: Brain Tumor Classification Using Deep Learning | Python | Tensorflow | Keras",
       "youtube_url": "https://www.youtube.com/embed/-zmBMxpNDqQ",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
-      "summary": "Hands-on project: Advance DL Project 15: Brain Tumor Classification Using Deep Learning | Python | Tensorflow | Keras. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/-zmBMxpNDqQ/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/-zmBMxpNDqQ/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Brain Tumor Classification Using Deep Learning",
+        "problem_statement": "Manual MRI-based brain tumor classification is time-consuming and expert-dependent.",
+        "objective": "Automate brain tumor type classification from MRI scans using EfficientNet and Grad-CAM visualization.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "EfficientNet",
+          "Grad-CAM",
+          "OpenCV"
+        ],
+        "methodology": "Transfer learning with EfficientNetB0 on MRI scan dataset, fine-tuning, Grad-CAM for explainability of predictions.",
+        "key_outcomes": [
+          "Multi-class tumor classification",
+          "Grad-CAM heat map visualization",
+          "High accuracy with transfer learning",
+          "Explainable AI for clinical use"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=-zmBMxpNDqQ",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / Medical Imaging"
+      }
     },
     {
       "id": "T0R4DUehvSc",
       "title": "Advance Project 16: Multiple Disease Prediction Application Using Python",
       "youtube_url": "https://www.youtube.com/embed/T0R4DUehvSc",
       "github_repo": "https://github.com/Chando0185/Multiple_Disease_Prediction",
-      "summary": "Hands-on project: Advance Project 16: Multiple Disease Prediction Application Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/T0R4DUehvSc/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/T0R4DUehvSc/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Multiple Disease Prediction Application",
+        "problem_statement": "Individual disease prediction tools create friction; a unified app improves accessibility.",
+        "objective": "Build a multi-disease prediction web app covering diabetes, heart disease, and Parkinson's in a single interface.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Streamlit",
+          "Multiple ML models",
+          "Pickle"
+        ],
+        "methodology": "Trained separate optimized models for each disease, saved with Pickle, unified under a multi-page Streamlit interface.",
+        "key_outcomes": [
+          "Three-disease prediction system",
+          "Single deployable web app",
+          "User-friendly clinical input form",
+          "Pre-trained model integration"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=T0R4DUehvSc",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Full-Stack ML App"
+      }
     },
     {
       "id": "1SQIrxhMuUs",
       "title": "Advance DL Project 17: PNEUMONIA Detection Using Deep Learning | KNOWLEDGE DOCTOR | Mishu",
       "youtube_url": "https://www.youtube.com/embed/1SQIrxhMuUs",
       "github_repo": "https://github.com/Chando0185/Chest_x_ray_Detection",
-      "summary": "Hands-on project: Advance DL Project 17: PNEUMONIA Detection Using Deep Learning | KNOWLEDGE DOCTOR | Mishu. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/1SQIrxhMuUs/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/1SQIrxhMuUs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Pneumonia Detection Using Deep Learning",
+        "problem_statement": "Pneumonia kills over 2M people annually; rapid, automated detection from X-rays can save lives.",
+        "objective": "Detect pneumonia from chest X-ray images using a convolutional neural network classifier.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "CNN",
+          "OpenCV",
+          "Chest X-ray Dataset"
+        ],
+        "methodology": "CNN architecture trained on Kaggle chest X-ray dataset, data augmentation to handle class imbalance, binary classification evaluation.",
+        "key_outcomes": [
+          "90%+ detection accuracy",
+          "Binary pneumonia/normal classifier",
+          "Data augmentation pipeline",
+          "Deployable diagnostic aid"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=1SQIrxhMuUs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / Medical Imaging"
+      }
     },
     {
       "id": "URsf6uDHqM0",
       "title": "Project 18: NETFLIX Interactive Dashboard Using PowerBI",
       "youtube_url": "https://www.youtube.com/embed/URsf6uDHqM0",
       "github_repo": "https://github.com/Chando0185/NETFLIX_Interactive_Dashboard",
-      "summary": "Hands-on project: Project 18: NETFLIX Interactive Dashboard Using PowerBI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/URsf6uDHqM0/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/URsf6uDHqM0/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Netflix Interactive Dashboard Using Power BI",
+        "problem_statement": "Netflix's vast content catalog requires visual analytics tools for business and content strategy insights.",
+        "objective": "Design an interactive Power BI dashboard to visualize Netflix content trends, genres, ratings, and global distribution.",
+        "tech_stack": [
+          "Power BI",
+          "DAX",
+          "Netflix Dataset",
+          "Data Modeling",
+          "Interactive Visuals"
+        ],
+        "methodology": "Data cleaning and modeling of Netflix dataset, DAX measures for KPIs, interactive slicers, map charts, and time-series visuals.",
+        "key_outcomes": [
+          "Interactive content analytics dashboard",
+          "Genre & country distribution maps",
+          "Release trend analysis",
+          "Ratings & duration insights"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=URsf6uDHqM0",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Data Visualization / Business Intelligence"
+      }
     },
     {
       "id": "EwCpPZIJz5w",
       "title": "Project 19: Gender Classification By Names Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/EwCpPZIJz5w",
       "github_repo": "https://github.com/Chando0185/Gender_Classification_By_Names",
-      "summary": "Hands-on project: Project 19: Gender Classification By Names Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/EwCpPZIJz5w/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/EwCpPZIJz5w/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Gender Classification By Names Using ML",
+        "problem_statement": "Automatically inferring gender from names is valuable in demographic analysis, personalization, and data enrichment.",
+        "objective": "Build a name-based gender classifier using NLP feature extraction and machine learning.",
+        "tech_stack": [
+          "Python",
+          "NLTK",
+          "Scikit-learn",
+          "Feature Engineering",
+          "Naive Bayes"
+        ],
+        "methodology": "Extracted phonetic and character-level features from names, trained Naive Bayes and Decision Tree classifiers, evaluated on diverse name datasets.",
+        "key_outcomes": [
+          "~80% classification accuracy",
+          "Character n-gram features",
+          "Multi-cultural name handling",
+          "Lightweight deployable model"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=EwCpPZIJz5w",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Classification"
+      }
     },
     {
       "id": "T7_GR8l-N5A",
-      "title": "Project 20 : Crop Recommendation Using Machine Learning",
+      "title": "Project 20: Crop Recommendation Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/T7_GR8l-N5A",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Hybrid%20Recommendation%20System%20using%20Python",
-      "summary": "Hands-on project: Project 20 : Crop Recommendation Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/T7_GR8l-N5A/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/T7_GR8l-N5A/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Crop Recommendation Using Machine Learning",
+        "problem_statement": "Farmers lack data-driven guidance on optimal crop selection for their soil and climate conditions.",
+        "objective": "Recommend the most suitable crop based on soil nutrients, temperature, humidity, and rainfall data.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Random Forest",
+          "Pandas",
+          "Streamlit"
+        ],
+        "methodology": "Analyzed agricultural dataset with 22 crop types, feature importance analysis, trained Random Forest with hyperparameter tuning.",
+        "key_outcomes": [
+          "22-class crop recommendation",
+          "99% model accuracy",
+          "Interactive farmer-facing web app",
+          "Soil and climate-based inputs"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=T7_GR8l-N5A",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agriculture / Predictive Modeling"
+      }
     },
     {
       "id": "6k7mqf3m8uw",
       "title": "Project 21: Emotion Classification Using LSTM & Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/6k7mqf3m8uw",
       "github_repo": "https://github.com/Chando0185/Emotion_Classification",
-      "summary": "Hands-on project: Project 21: Emotion Classification Using LSTM & Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/6k7mqf3m8uw/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/6k7mqf3m8uw/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Emotion Classification Using LSTM & ML",
+        "problem_statement": "Detecting nuanced emotions in text at scale requires deep sequential modeling beyond traditional ML.",
+        "objective": "Classify text into emotion categories using LSTM-based deep learning for sequential context understanding.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "LSTM",
+          "Word Embeddings",
+          "Tokenizer"
+        ],
+        "methodology": "Text tokenization and padding, GloVe/custom word embeddings, LSTM network training, compared with traditional ML baselines.",
+        "key_outcomes": [
+          "LSTM outperforms classical models",
+          "Multi-class emotion prediction",
+          "Word embedding visualization",
+          "Robust sequential context capture"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=6k7mqf3m8uw",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / NLP"
+      }
     },
     {
       "id": "1oC1omuFLrI",
-      "title": "Project 22 : Credit Card Fraud Detection Using Machine Learning",
+      "title": "Project 22: Credit Card Fraud Detection Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/1oC1omuFLrI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Online%20Payments%20Fraud%20Detection",
-      "summary": "Hands-on project: Project 22 : Credit Card Fraud Detection Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/1oC1omuFLrI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/1oC1omuFLrI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Credit Card Fraud Detection Using ML",
+        "problem_statement": "Credit card fraud causes massive financial losses; detecting fraud in highly imbalanced transaction data is challenging.",
+        "objective": "Build a fraud detection model using ML techniques to identify fraudulent credit card transactions.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "SMOTE",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "methodology": "Addressed class imbalance with SMOTE/undersampling, trained XGBoost and Random Forest, evaluated using precision-recall and F1 score.",
+        "key_outcomes": [
+          "High recall fraud detection",
+          "Imbalance handling comparison",
+          "Confusion matrix & ROC analysis",
+          "Production-ready pipeline"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=1oC1omuFLrI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Anomaly Detection / Finance"
+      }
     },
     {
       "id": "LEnjAR6AwOo",
       "title": "Project 23: Crop Yield Prediction Using Machine Learning | KNOWLEDGE DOCTOR",
       "youtube_url": "https://www.youtube.com/embed/LEnjAR6AwOo",
       "github_repo": "https://github.com/Chando0185/Crop_Yield_Prediction",
-      "summary": "Hands-on project: Project 23: Crop Yield Prediction Using Machine Learning | KNOWLEDGE DOCTOR. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/LEnjAR6AwOo/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/LEnjAR6AwOo/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Crop Yield Prediction Using Machine Learning",
+        "problem_statement": "Unpredictable crop yields threaten food security and farmer income; predictive models enable proactive planning.",
+        "objective": "Predict crop yield per hectare using environmental, soil, and agricultural input data.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Pandas",
+          "Matplotlib",
+          "Flask"
+        ],
+        "methodology": "Feature engineering on crop yield dataset, regression model training, model comparison, Flask deployment for farmer use.",
+        "key_outcomes": [
+          "Accurate yield regression model",
+          "Flask web app deployment",
+          "Multi-crop support",
+          "Actionable yield forecasts"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=LEnjAR6AwOo",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agriculture / Regression"
+      }
     },
     {
       "id": "10ppTCNwaIc",
-      "title": "Project 24 : Email Spam Message Classification Using Machine Learning",
+      "title": "Project 24: Email Spam Message Classification Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/10ppTCNwaIc",
       "github_repo": "https://github.com/Chando0185/Email_Spam_Message_Classification",
-      "summary": "Hands-on project: Project 24 : Email Spam Message Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/10ppTCNwaIc/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/10ppTCNwaIc/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Email Spam Detection Using Machine Learning",
+        "problem_statement": "Spam emails account for ~45% of all email traffic, wasting time and posing security risks.",
+        "objective": "Classify emails as spam or ham using NLP and machine learning with high precision and recall.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "NLTK",
+          "TF-IDF",
+          "Naive Bayes",
+          "Streamlit"
+        ],
+        "methodology": "Email text preprocessing, TF-IDF vectorization, Naive Bayes and SVM classifiers, evaluation with precision/recall/F1.",
+        "key_outcomes": [
+          "98%+ classification accuracy",
+          "Low false-positive rate",
+          "Streamlit web interface",
+          "Generalization to unseen emails"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=10ppTCNwaIc",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Text Classification"
+      }
     },
     {
       "id": "C5wRAlLuuY0",
       "title": "Project 25: IMDB Movie Review Sentiment Analysis Using Deep Learning",
       "youtube_url": "https://www.youtube.com/embed/C5wRAlLuuY0",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Movie%20Recommender%20System%20Using%20Python",
-      "summary": "Hands-on project: Project 25: IMDB Movie Review Sentiment Analysis Using Deep Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/C5wRAlLuuY0/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/C5wRAlLuuY0/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "IMDB Movie Review Sentiment Analysis",
+        "problem_statement": "Opinion mining from movie reviews helps studios and critics understand audience sentiment at scale.",
+        "objective": "Perform binary sentiment classification (positive/negative) on IMDB movie reviews using deep learning.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "LSTM",
+          "Embedding Layer",
+          "IMDB Dataset"
+        ],
+        "methodology": "Text tokenization with Keras, embedding layer for word representations, LSTM for sequential context, binary cross-entropy training.",
+        "key_outcomes": [
+          "90%+ sentiment accuracy",
+          "Deep NLP pipeline end-to-end",
+          "Handles review length variability",
+          "Comparable to state-of-the-art"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=C5wRAlLuuY0",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / Sentiment Analysis"
+      }
     },
     {
       "id": "iX5KxPXgXQw",
       "title": "Project 26: Face Mask Classification Using Deep Learning",
       "youtube_url": "https://www.youtube.com/embed/iX5KxPXgXQw",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Face%20Mask%20Classification",
-      "summary": "Hands-on project: Project 26: Face Mask Classification Using Deep Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/iX5KxPXgXQw/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/iX5KxPXgXQw/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Face Mask Classification Using Deep Learning",
+        "problem_statement": "COVID-19 enforced mask mandates require automated compliance monitoring in public spaces.",
+        "objective": "Build a real-time face mask detection system to classify masked vs. unmasked faces from images.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "CNN",
+          "OpenCV",
+          "MobileNetV2"
+        ],
+        "methodology": "Transfer learning with MobileNetV2, custom classification head, data augmentation, real-time inference with OpenCV.",
+        "key_outcomes": [
+          "95%+ classification accuracy",
+          "Real-time video inference",
+          "Lightweight deployable model",
+          "Transfer learning efficiency"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=iX5KxPXgXQw",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Computer Vision / Deep Learning"
+      }
     },
     {
       "id": "2oQUSo3pzys",
-      "title": "Project 27: Brain Tumor Detection Using YOLOv10 | Train Yolov10 Object Detection l Custom Dataset |",
+      "title": "Project 27: Brain Tumor Detection Using YOLOv10",
       "youtube_url": "https://www.youtube.com/embed/2oQUSo3pzys",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
-      "summary": "Hands-on project: Project 27: Brain Tumor Detection Using YOLOv10 | Train Yolov10 Object Detection l Custom Dataset |. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/2oQUSo3pzys/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/2oQUSo3pzys/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Brain Tumor Detection Using YOLOv10",
+        "problem_statement": "Radiologists face high workloads; automated real-time tumor localization from MRI scans reduces diagnostic time.",
+        "objective": "Train a YOLOv10 object detection model on a custom brain tumor MRI dataset for accurate tumor localization.",
+        "tech_stack": [
+          "Python",
+          "YOLOv10",
+          "Ultralytics",
+          "OpenCV",
+          "Custom Dataset",
+          "Roboflow"
+        ],
+        "methodology": "Custom dataset annotation on Roboflow, YOLOv10 training with transfer learning, mAP evaluation, bounding box visualization.",
+        "key_outcomes": [
+          "Real-time tumor detection & localization",
+          "Custom trained YOLOv10 model",
+          "High mAP on validation set",
+          "Bounding box visualization output"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=2oQUSo3pzys",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Computer Vision / Medical Imaging"
+      }
     },
     {
       "id": "2C_bUATI6EU",
       "title": "Project 28: Cricket Score Predictor Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/2C_bUATI6EU",
       "github_repo": "https://github.com/Chando0185/Cricket_Score_Predictor",
-      "summary": "Hands-on project: Project 28: Cricket Score Predictor Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/2C_bUATI6EU/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/2C_bUATI6EU/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Cricket Score Predictor Using Machine Learning",
+        "problem_statement": "Cricket score prediction during live matches enhances fan engagement and strategic team decisions.",
+        "objective": "Predict the final score of a cricket innings based on live match features using regression models.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Pandas",
+          "Streamlit",
+          "IPL Dataset"
+        ],
+        "methodology": "Feature engineering on historical IPL data (venue, teams, over, wickets, runs), trained XGBoost regressor, deployed on Streamlit.",
+        "key_outcomes": [
+          "Real-time score prediction",
+          "IPL historical data analysis",
+          "Interactive match simulation",
+          "XGBoost regression model"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=2C_bUATI6EU",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Sports Analytics / Regression"
+      }
     },
     {
       "id": "vuempK2XYhw",
-      "title": "Project 29: Blood Cell Detect and Count Using YOLOv10 | YOLOv10 Object Detection l Custom Dataset",
+      "title": "Project 29: Blood Cell Detect and Count Using YOLOv10",
       "youtube_url": "https://www.youtube.com/embed/vuempK2XYhw",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
-      "summary": "Hands-on project: Project 29: Blood Cell Detect and Count Using YOLOv10 | YOLOv10 Object Detection l Custom Dataset. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/vuempK2XYhw/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/vuempK2XYhw/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Blood Cell Detection & Count Using YOLOv10",
+        "problem_statement": "Manual blood cell counting in CBC reports is tedious and error-prone for pathology labs.",
+        "objective": "Automatically detect and count RBCs, WBCs, and platelets from microscopic blood smear images using YOLOv10.",
+        "tech_stack": [
+          "Python",
+          "YOLOv10",
+          "Ultralytics",
+          "OpenCV",
+          "Custom Blood Cell Dataset"
+        ],
+        "methodology": "Annotated blood cell dataset, YOLOv10 object detection fine-tuning, multi-class cell detection with count output.",
+        "key_outcomes": [
+          "Automated CBC image analysis",
+          "Multi-class cell detection",
+          "Count output per cell type",
+          "Deployable diagnostic tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=vuempK2XYhw",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Computer Vision / Medical Imaging"
+      }
     },
     {
       "id": "YPIABCflsBs",
-      "title": "Project 30: Indian Coin Detection & Count Using Yolov10 | YOLOv10 Object Detection l Custom Dataset",
+      "title": "Project 30: Indian Coin Detection & Count Using Yolov10",
       "youtube_url": "https://www.youtube.com/embed/YPIABCflsBs",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
-      "summary": "Hands-on project: Project 30: Indian Coin Detection & Count Using Yolov10 | YOLOv10 Object Detection l Custom Dataset. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/YPIABCflsBs/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/YPIABCflsBs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Indian Coin Detection & Count Using YOLOv10",
+        "problem_statement": "Manual coin counting is slow and error-prone in retail and banking contexts.",
+        "objective": "Detect and count Indian currency coins from images using a custom-trained YOLOv10 model.",
+        "tech_stack": [
+          "Python",
+          "YOLOv10",
+          "Ultralytics",
+          "OpenCV",
+          "Custom Coin Dataset"
+        ],
+        "methodology": "Custom coin dataset annotation, YOLOv10 model training, denomination-wise detection and count aggregation.",
+        "key_outcomes": [
+          "Denomination-aware coin detection",
+          "Automated total value calculation",
+          "Custom YOLOv10 model",
+          "Practical retail/banking application"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=YPIABCflsBs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Computer Vision / Object Detection"
+      }
     },
     {
       "id": "AOlC-45DE-0",
-      "title": "Project 31: Big Mart Sale Prediction Using Machine Learning | KNOWLEDGE DOCTOR | Mishu",
+      "title": "Project 31: Big Mart Sale Prediction Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/AOlC-45DE-0",
       "github_repo": "https://github.com/Chando0185/Big_Mart_Sale_Prediction",
-      "summary": "Hands-on project: Project 31: Big Mart Sale Prediction Using Machine Learning | KNOWLEDGE DOCTOR | Mishu. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/AOlC-45DE-0/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/AOlC-45DE-0/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Big Mart Sales Prediction Using ML",
+        "problem_statement": "Retail chains need accurate sales forecasts to optimize inventory, reduce waste, and improve revenue.",
+        "objective": "Predict individual product sales across Big Mart stores using store and product features.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Pandas",
+          "Streamlit"
+        ],
+        "methodology": "Missing value imputation, label encoding, XGBoost regressor training, hyperparameter optimization, Streamlit deployment.",
+        "key_outcomes": [
+          "Accurate retail sales forecasting",
+          "Feature importance analysis",
+          "Handles missing data robustly",
+          "Interactive prediction interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=AOlC-45DE-0",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Retail Analytics / Regression"
+      }
     },
     {
       "id": "XONkVF_0LFU",
-      "title": "Advance Project 32 : Powerful JARVIS Using Natural Language Processing & Python",
+      "title": "Advance Project 32: Powerful JARVIS Using Natural Language Processing & Python",
       "youtube_url": "https://www.youtube.com/embed/XONkVF_0LFU",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Jarvis%20Python%202.0",
-      "summary": "Hands-on project: Advance Project 32 : Powerful JARVIS Using Natural Language Processing & Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/XONkVF_0LFU/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/XONkVF_0LFU/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Powerful JARVIS Voice Assistant Using NLP",
+        "problem_statement": "Personal productivity is enhanced by intelligent voice assistants that understand natural language commands.",
+        "objective": "Build a JARVIS-like voice assistant capable of web search, app control, and task automation using NLP.",
+        "tech_stack": [
+          "Python",
+          "SpeechRecognition",
+          "pyttsx3",
+          "NLTK",
+          "Wikipedia API",
+          "OS module"
+        ],
+        "methodology": "Voice-to-text pipeline, intent parsing with NLP, modular command handling for diverse tasks, text-to-speech feedback loop.",
+        "key_outcomes": [
+          "Multi-command voice assistant",
+          "Web search & app control",
+          "NLP-based intent recognition",
+          "Extensible command architecture"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=XONkVF_0LFU",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Voice AI"
+      }
     },
     {
       "id": "1V1m-f2ke_4",
       "title": "Project 33: Movie Recommendation System Using Collaborative Filtering",
       "youtube_url": "https://www.youtube.com/embed/1V1m-f2ke_4",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Hybrid%20Recommendation%20System%20using%20Python",
-      "summary": "Hands-on project: Project 33: Movie Recommendation System Using Collaborative Filtering. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/1V1m-f2ke_4/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/1V1m-f2ke_4/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Movie Recommendation System Using Collaborative Filtering",
+        "problem_statement": "Generic movie suggestions fail to match user taste; collaborative filtering enables personalized discovery.",
+        "objective": "Build a collaborative filtering recommendation engine that suggests movies based on user rating patterns.",
+        "tech_stack": [
+          "Python",
+          "Surprise Library",
+          "Pandas",
+          "Cosine Similarity",
+          "SVD"
+        ],
+        "methodology": "User-item matrix construction from MovieLens data, SVD matrix factorization, cosine similarity for neighborhood methods, RMSE evaluation.",
+        "key_outcomes": [
+          "Personalized movie recommendations",
+          "SVD-based collaborative filtering",
+          "RMSE-optimized model",
+          "Scalable user-item pipeline"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=1V1m-f2ke_4",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Recommendation System"
+      }
     },
     {
       "id": "NXXvrlTK6CY",
       "title": "Project 34: Medicine Recommender System Using Python",
       "youtube_url": "https://www.youtube.com/embed/NXXvrlTK6CY",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Movie%20Recommender%20System%20Using%20Python",
-      "summary": "Hands-on project: Project 34: Medicine Recommender System Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/NXXvrlTK6CY/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/NXXvrlTK6CY/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Medicine Recommender System Using Python",
+        "problem_statement": "Patients need reliable, symptom-based medicine suggestions to reduce self-medication errors.",
+        "objective": "Develop a medicine recommendation system that suggests medications based on diagnosed diseases.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Pandas",
+          "Streamlit",
+          "Medical Datasets"
+        ],
+        "methodology": "Disease-medicine mapping from medical datasets, similarity-based recommendation engine, Flask/Streamlit user interface.",
+        "key_outcomes": [
+          "Disease-to-medicine recommendations",
+          "Top-N drug suggestions",
+          "User-friendly query interface",
+          "Expandable medical knowledge base"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=NXXvrlTK6CY",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Recommendation System"
+      }
     },
     {
       "id": "KzSF4eAl_bs",
-      "title": "Project 35 : Product Search Engine Using Machine Learning",
+      "title": "Project 35: Product Search Engine Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/KzSF4eAl_bs",
       "github_repo": "https://github.com/Chando0185/Product_Search_Engine",
-      "summary": "Hands-on project: Project 35 : Product Search Engine Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/KzSF4eAl_bs/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/KzSF4eAl_bs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Product Search Engine Using Machine Learning",
+        "problem_statement": "E-commerce platforms require intelligent search to return relevant products beyond simple keyword matching.",
+        "objective": "Build a semantic product search engine using ML to return contextually relevant results.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "TF-IDF",
+          "Cosine Similarity",
+          "Streamlit",
+          "Product Dataset"
+        ],
+        "methodology": "Product descriptions vectorized with TF-IDF, cosine similarity scoring for query-product matching, ranked result display.",
+        "key_outcomes": [
+          "Semantic product search",
+          "Ranked relevance scoring",
+          "Interactive search UI",
+          "Scalable to large catalogs"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=KzSF4eAl_bs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Information Retrieval"
+      }
     },
     {
       "id": "JKlX_o0iDSA",
-      "title": "Project 36 : Resume Categorization Using Machine Learning",
+      "title": "Project 36: Resume Categorization Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/JKlX_o0iDSA",
       "github_repo": "https://github.com/Chando0185/Resume_Categorization",
-      "summary": "Hands-on project: Project 36 : Resume Categorization Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/JKlX_o0iDSA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/JKlX_o0iDSA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Resume Categorization Using Machine Learning",
+        "problem_statement": "HR teams manually sort hundreds of resumes; automated categorization speeds up talent acquisition.",
+        "objective": "Automatically categorize resumes into job domains (IT, Finance, Healthcare, etc.) using NLP and ML.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "NLTK",
+          "TF-IDF",
+          "SVM",
+          "Streamlit"
+        ],
+        "methodology": "Resume text extraction and preprocessing, TF-IDF vectorization, SVM multi-class classification, category prediction with confidence scores.",
+        "key_outcomes": [
+          "Multi-domain resume classifier",
+          "Automated HR screening tool",
+          "High category accuracy",
+          "Streamlit upload interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=JKlX_o0iDSA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / HR Tech"
+      }
     },
     {
       "id": "sGf46BS7k7g",
-      "title": "Project 37 : Potato Disease Classification Using Convolutional Neural Network",
+      "title": "Project 37: Potato Disease Classification Using Convolutional Neural Network",
       "youtube_url": "https://www.youtube.com/embed/sGf46BS7k7g",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Potato%20Disease%20Classification",
-      "summary": "Hands-on project: Project 37 : Potato Disease Classification Using Convolutional Neural Network. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/sGf46BS7k7g/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/sGf46BS7k7g/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Potato Disease Classification Using CNN",
+        "problem_statement": "Potato diseases cause 20-40% crop losses globally; early visual detection enables targeted treatment.",
+        "objective": "Classify potato leaf images into healthy, early blight, and late blight categories using CNN.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "CNN",
+          "PlantVillage Dataset",
+          "FastAPI"
+        ],
+        "methodology": "Image augmentation on PlantVillage dataset, CNN training from scratch, softmax classification, FastAPI deployment for mobile use.",
+        "key_outcomes": [
+          "98% classification accuracy",
+          "Three-class leaf disease detector",
+          "FastAPI deployment",
+          "Practical agricultural AI tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=sGf46BS7k7g",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agriculture / Computer Vision"
+      }
     },
     {
       "id": "2qvR6wrgpuo",
       "title": "Project 38: Cyber Bullying Detection Using Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/2qvR6wrgpuo",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
-      "summary": "Hands-on project: Project 38: Cyber Bullying Detection Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/2qvR6wrgpuo/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/2qvR6wrgpuo/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Cyber Bullying Detection Using Machine Learning",
+        "problem_statement": "Online harassment and cyberbullying cause significant psychological harm; automated detection is essential for platform safety.",
+        "objective": "Detect cyberbullying in social media text using NLP feature extraction and classification models.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "NLTK",
+          "TF-IDF",
+          "Logistic Regression",
+          "Streamlit"
+        ],
+        "methodology": "Social media text preprocessing, TF-IDF feature extraction, multi-class bullying category classification, threshold tuning.",
+        "key_outcomes": [
+          "Multi-category bullying detection",
+          "High precision classifier",
+          "Real-time text input screening",
+          "Platform safety application"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=2qvR6wrgpuo",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Social Safety"
+      }
     },
     {
       "id": "BA3JmwdX5ks",
-      "title": "Project 39 : UR - Cristiano CR7 Exploratory Data Analysis Using Python",
+      "title": "Project 39: Cristiano CR7 Exploratory Data Analysis Using Python",
       "youtube_url": "https://www.youtube.com/embed/BA3JmwdX5ks",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Data%20Analysis%20Agent",
-      "summary": "Hands-on project: Project 39 : UR - Cristiano CR7 Exploratory Data Analysis Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/BA3JmwdX5ks/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/BA3JmwdX5ks/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Cristiano Ronaldo EDA Using Python",
+        "problem_statement": "Sports analytics requires deep statistical exploration to uncover patterns in player performance.",
+        "objective": "Perform exploratory data analysis on Cristiano Ronaldo's career statistics to derive performance insights.",
+        "tech_stack": [
+          "Python",
+          "Pandas",
+          "Matplotlib",
+          "Seaborn",
+          "Plotly",
+          "Sports Dataset"
+        ],
+        "methodology": "Data cleaning of career stats dataset, univariate and bivariate analysis, temporal trend plots, season-by-season comparison.",
+        "key_outcomes": [
+          "Career goal & assist trends",
+          "Club and international performance comparison",
+          "Interactive visualizations",
+          "Statistical performance summary"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=BA3JmwdX5ks",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Sports Analytics / EDA"
+      }
     },
     {
       "id": "VZXdkOo3xNI",
-      "title": "Project 40 : Car Parking Detection & Space Counter Using Deep Learning | Flask | OpenCV",
+      "title": "Project 40: Car Parking Detection & Space Counter Using Deep Learning | Flask | OpenCV",
       "youtube_url": "https://www.youtube.com/embed/VZXdkOo3xNI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Parking_Space_Detection",
-      "summary": "Hands-on project: Project 40 : Car Parking Detection & Space Counter Using Deep Learning | Flask | OpenCV. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/VZXdkOo3xNI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/VZXdkOo3xNI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Car Parking Detection & Space Counter",
+        "problem_statement": "Urban parking management is inefficient; automated space detection reduces traffic congestion.",
+        "objective": "Detect available and occupied parking spaces in real-time using computer vision from CCTV footage.",
+        "tech_stack": [
+          "Python",
+          "OpenCV",
+          "CNN",
+          "Flask",
+          "NumPy",
+          "Parking Lot Dataset"
+        ],
+        "methodology": "ROI-based parking space selection, pixel difference analysis for occupancy, Flask-based live dashboard with space count display.",
+        "key_outcomes": [
+          "Real-time occupancy detection",
+          "Interactive parking map UI",
+          "Flask-served live dashboard",
+          "Low-cost vision-based system"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=VZXdkOo3xNI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Computer Vision / Smart City"
+      }
     },
     {
       "id": "8U0f0u6y5GA",
-      "title": "Project 41: Credit Card Default Prediction Using Python | Hindi Tutorial | Multiverse Series",
+      "title": "Project 41: Credit Card Default Prediction Using Python",
       "youtube_url": "https://www.youtube.com/embed/8U0f0u6y5GA",
       "github_repo": "https://github.com/Chando0185/Credit_Card_Default_Prediction",
-      "summary": "Hands-on project: Project 41: Credit Card Default Prediction Using Python | Hindi Tutorial | Multiverse Series. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/8U0f0u6y5GA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/8U0f0u6y5GA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Credit Card Default Prediction Using Python",
+        "problem_statement": "Banks lose billions to credit defaults; proactive ML-based risk scoring enables preventive action.",
+        "objective": "Predict credit card payment default probability using customer financial and demographic data.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Pandas",
+          "Streamlit",
+          "UCI Dataset"
+        ],
+        "methodology": "Feature engineering on credit data, handling class imbalance, XGBoost model training, Streamlit deployment.",
+        "key_outcomes": [
+          "Default risk scoring model",
+          "Feature importance for risk factors",
+          "Streamlit web app deployment",
+          "Actionable risk insights"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=8U0f0u6y5GA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Finance / Risk Assessment"
+      }
     },
     {
       "id": "Kf33NwE2jT0",
       "title": "Project 42: Flight Price Prediction Using Python & React JS | Machine Learning | Tailwind CSS, Flask",
       "youtube_url": "https://www.youtube.com/embed/Kf33NwE2jT0",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Flight_Price_Prediction",
-      "summary": "Hands-on project: Project 42: Flight Price Prediction Using Python & React JS | Machine Learning | Tailwind CSS, Flask. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/Kf33NwE2jT0/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/Kf33NwE2jT0/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Flight Price Prediction Using ML & React",
+        "problem_statement": "Airline ticket prices fluctuate unpredictably; passengers benefit from ML-based price forecasting.",
+        "objective": "Build a full-stack flight price prediction app with React frontend and Flask ML backend.",
+        "tech_stack": [
+          "Python",
+          "Flask",
+          "React",
+          "Tailwind CSS",
+          "Scikit-learn",
+          "XGBoost"
+        ],
+        "methodology": "Feature engineering on flight booking data, XGBoost regressor training, REST API via Flask, React.js frontend with Tailwind UI.",
+        "key_outcomes": [
+          "Full-stack ML web application",
+          "Real-time price prediction API",
+          "Modern React UI with Tailwind",
+          "Airline route-aware features"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=Kf33NwE2jT0",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Full-Stack ML / Travel Tech"
+      }
     },
     {
       "id": "OY2UOiLhdgI",
       "title": "Project 43: Loan Approval Prediction Using Python & FastAPI | Multiverse Series | Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/OY2UOiLhdgI",
       "github_repo": "https://github.com/Chando0185/Loan_Approval_Prediction",
-      "summary": "Hands-on project: Project 43: Loan Approval Prediction Using Python & FastAPI | Multiverse Series | Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/OY2UOiLhdgI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/OY2UOiLhdgI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Loan Approval Prediction Using FastAPI",
+        "problem_statement": "Manual loan approval processes are slow and inconsistent; ML enables fair, automated credit decisions.",
+        "objective": "Predict loan approval status using applicant financial features via a FastAPI-deployed ML model.",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "Scikit-learn",
+          "Pandas",
+          "Pydantic",
+          "Uvicorn"
+        ],
+        "methodology": "Preprocessing on loan dataset, classification model training, FastAPI with Pydantic validation, JSON prediction endpoint.",
+        "key_outcomes": [
+          "RESTful ML prediction API",
+          "FastAPI deployment",
+          "Approval/rejection prediction",
+          "Scalable microservice architecture"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=OY2UOiLhdgI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Finance / API Development"
+      }
     },
     {
       "id": "sKmVkfGIEIA",
       "title": "50 LPA Machine Learning Projects Idea For Your Resume",
       "youtube_url": "https://www.youtube.com/embed/sKmVkfGIEIA",
       "github_repo": "https://github.com/Chando0185/50_LPA_Machine_Learning_Projects_Idea_For_Your_Resume",
-      "summary": "Hands-on project: 50 LPA Machine Learning Projects Idea For Your Resume. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/sKmVkfGIEIA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/sKmVkfGIEIA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "50 LPA ML Project Ideas for Your Resume",
+        "problem_statement": "Job seekers need high-impact ML project ideas that stand out to top-tier recruiters.",
+        "objective": "Curate 50 industry-relevant machine learning project ideas targeting 50 LPA+ roles.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Scikit-learn",
+          "NLP",
+          "Computer Vision",
+          "MLOps"
+        ],
+        "methodology": "Research-based curation of high-demand ML domains, categorization by difficulty and industry impact, with implementation hints.",
+        "key_outcomes": [
+          "50 resume-worthy project ideas",
+          "Organized by domain and difficulty",
+          "Industry-aligned project themes",
+          "Career roadmap guidance"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=sKmVkfGIEIA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Career / Resource"
+      }
     },
     {
       "id": "7dnBxHbVMV8",
       "title": "Project 44: Stock Trend Prediction Using Python & Machine Learning | Flask | LSTM",
       "youtube_url": "https://www.youtube.com/embed/7dnBxHbVMV8",
       "github_repo": "https://github.com/Chando0185/Stock_Trend_Prediction",
-      "summary": "Hands-on project: Project 44: Stock Trend Prediction Using Python & Machine Learning | Flask | LSTM. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/7dnBxHbVMV8/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/7dnBxHbVMV8/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Stock Trend Prediction Using LSTM & Flask",
+        "problem_statement": "Investors need data-driven tools to forecast stock price trends and inform buy/sell decisions.",
+        "objective": "Predict future stock price trends using LSTM deep learning on historical market data.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "LSTM",
+          "Flask",
+          "Yahoo Finance API"
+        ],
+        "methodology": "Historical stock data retrieval via yfinance, LSTM time-series modeling, rolling window prediction, Flask visualization dashboard.",
+        "key_outcomes": [
+          "Multi-step stock trend prediction",
+          "LSTM sequential modeling",
+          "Interactive Flask chart dashboard",
+          "Any ticker-based analysis"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=7dnBxHbVMV8",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Finance / Time Series"
+      }
     },
     {
       "id": "TsnN5ucGfBA",
-      "title": "Advance Project 45 : Brain Stroke Prediction Using Machine Learning | Flask | Python",
+      "title": "Advance Project 45: Brain Stroke Prediction Using Machine Learning | Flask | Python",
       "youtube_url": "https://www.youtube.com/embed/TsnN5ucGfBA",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
-      "summary": "Hands-on project: Advance Project 45 : Brain Stroke Prediction Using Machine Learning | Flask | Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/TsnN5ucGfBA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/TsnN5ucGfBA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Brain Stroke Prediction Using ML & Flask",
+        "problem_statement": "Brain strokes are a leading cause of disability; early risk prediction can enable preventive care.",
+        "objective": "Predict stroke risk from patient health parameters using machine learning.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Flask",
+          "Pandas",
+          "Random Forest",
+          "Stroke Dataset"
+        ],
+        "methodology": "Preprocessing of stroke risk dataset, handling class imbalance, ensemble model training, Flask web app for clinical input.",
+        "key_outcomes": [
+          "Stroke risk prediction model",
+          "Handles imbalanced medical data",
+          "Flask-deployed clinical tool",
+          "Risk factor analysis"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=TsnN5ucGfBA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Medical AI"
+      }
     },
     {
       "id": "4EIct9dD9Ko",
-      "title": "Project 46 : Cryptocurrency (Bitcoin) Price Prediction Using Python & Deep Learning | LSTM | Flask",
+      "title": "Project 46: Cryptocurrency (Bitcoin) Price Prediction Using Python & Deep Learning | LSTM | Flask",
       "youtube_url": "https://www.youtube.com/embed/4EIct9dD9Ko",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Flight_Price_Prediction",
-      "summary": "Hands-on project: Project 46 : Cryptocurrency (Bitcoin) Price Prediction Using Python & Deep Learning | LSTM | Flask. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/4EIct9dD9Ko/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/4EIct9dD9Ko/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Bitcoin Price Prediction Using LSTM & Flask",
+        "problem_statement": "Cryptocurrency markets are highly volatile; LSTM-based forecasting aids traders in risk management.",
+        "objective": "Predict Bitcoin closing prices using LSTM deep learning on historical OHLCV data.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "LSTM",
+          "Flask",
+          "CoinGecko API"
+        ],
+        "methodology": "Historical BTC data preprocessing and normalization, LSTM multi-layer model, sequence-to-one prediction, Flask price chart dashboard.",
+        "key_outcomes": [
+          "Short-term BTC price forecasting",
+          "LSTM time-series model",
+          "Live Flask prediction dashboard",
+          "RMSE-optimized performance"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=4EIct9dD9Ko",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Finance / Time Series"
+      }
     },
     {
       "id": "YEV17JLYf5I",
-      "title": "Project 47 : Rainfall Prediction Using Python & MLFlow | Flask | Machine Learning",
+      "title": "Project 47: Rainfall Prediction Using Python & MLFlow | Flask | Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/YEV17JLYf5I",
       "github_repo": "https://github.com/Chando0185/Rainfall_Prediction",
-      "summary": "Hands-on project: Project 47 : Rainfall Prediction Using Python & MLFlow | Flask | Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/YEV17JLYf5I/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/YEV17JLYf5I/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Rainfall Prediction Using MLFlow & Flask",
+        "problem_statement": "Accurate rainfall prediction enables agricultural planning, flood management, and water resource allocation.",
+        "objective": "Predict rainfall occurrence and quantity using ML models with MLFlow for experiment tracking.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "MLFlow",
+          "Flask",
+          "Pandas",
+          "Weather Dataset"
+        ],
+        "methodology": "Weather feature engineering, multiple classifier training with MLFlow tracking, best model selection, Flask-deployed prediction service.",
+        "key_outcomes": [
+          "MLOps-integrated prediction pipeline",
+          "MLFlow experiment tracking dashboard",
+          "Flask weather prediction API",
+          "Reproducible model registry"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=YEV17JLYf5I",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "MLOps / Environmental AI"
+      }
     },
     {
       "id": "tTBNNoGaQnI",
-      "title": "Project 48 : Customer Churn Prediction Using Python & Machine Learning | Flask | FastAPI",
+      "title": "Project 48: Customer Churn Prediction Using Python & Machine Learning | Flask | FastAPI",
       "youtube_url": "https://www.youtube.com/embed/tTBNNoGaQnI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Customer%20Segmentation",
-      "summary": "Hands-on project: Project 48 : Customer Churn Prediction Using Python & Machine Learning | Flask | FastAPI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/tTBNNoGaQnI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/tTBNNoGaQnI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Customer Churn Prediction Using ML",
+        "problem_statement": "Customer churn costs telecom and SaaS businesses millions; proactive retention is more cost-effective than acquisition.",
+        "objective": "Predict customer churn probability using behavioral and demographic features.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Flask",
+          "FastAPI",
+          "Pandas"
+        ],
+        "methodology": "Feature engineering on telecom churn dataset, SHAP-based feature importance, XGBoost classifier, FastAPI deployment.",
+        "key_outcomes": [
+          "Churn probability scoring",
+          "SHAP explainability",
+          "FastAPI prediction endpoint",
+          "Actionable retention insights"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=tTBNNoGaQnI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Business Analytics / CRM"
+      }
     },
     {
       "id": "uwj_2Dv8w5A",
-      "title": "Project 49 : Brain Tumor Classification with Convolutional Neural Network and Grad-CAM Visualization",
+      "title": "Project 49: Brain Tumor Classification with CNN and Grad-CAM Visualization",
       "youtube_url": "https://www.youtube.com/embed/uwj_2Dv8w5A",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
-      "summary": "Hands-on project: Project 49 : Brain Tumor Classification with Convolutional Neural Network and Grad-CAM Visualization. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/uwj_2Dv8w5A/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/uwj_2Dv8w5A/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Brain Tumor Classification with CNN & Grad-CAM",
+        "problem_statement": "Neural networks lack interpretability in medical contexts; Grad-CAM provides radiologist-grade explanations.",
+        "objective": "Classify brain tumor types from MRI images using CNN and visualize predictions with Grad-CAM.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "CNN",
+          "Grad-CAM",
+          "OpenCV"
+        ],
+        "methodology": "CNN training for multi-class tumor classification, Grad-CAM implementation for saliency visualization, clinical prediction reporting.",
+        "key_outcomes": [
+          "Multi-class tumor classification",
+          "Grad-CAM heatmap visualization",
+          "Explainable AI for medical imaging",
+          "Confidence-scored predictions"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=uwj_2Dv8w5A",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / Medical Imaging"
+      }
     },
     {
       "id": "8r2McTHzz_A",
       "title": "Project 50: End to End Generative AI Project | Job Analyzer with Interview Preparation Questions",
       "youtube_url": "https://www.youtube.com/embed/8r2McTHzz_A",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
-      "summary": "Hands-on project: Project 50: End to End Generative AI Project | Job Analyzer with Interview Preparation Questions. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/8r2McTHzz_A/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/8r2McTHzz_A/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Generative AI Job Analyzer & Interview Prep",
+        "problem_statement": "Job seekers waste time manually parsing job descriptions; AI can automate skill gap analysis and interview preparation.",
+        "objective": "Build a GenAI application that analyzes job descriptions and generates tailored interview preparation questions.",
+        "tech_stack": [
+          "Python",
+          "OpenAI API",
+          "LangChain",
+          "Streamlit",
+          "PDF Parsing"
+        ],
+        "methodology": "PDF/text job description ingestion, LLM-based skill extraction, question generation using prompt engineering, Streamlit interface.",
+        "key_outcomes": [
+          "Automated JD skill extraction",
+          "AI-generated interview questions",
+          "Resume-JD fit analysis",
+          "Career preparation assistant"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=8r2McTHzz_A",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Generative AI / Career Tech"
+      }
     },
     {
       "id": "iu1KDwcozME",
       "title": "Project 52: Build a Travel Planner with Multi-AI Agents and LangGraph",
       "youtube_url": "https://www.youtube.com/embed/iu1KDwcozME",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Travel%20Planner",
-      "summary": "Hands-on project: Project 52: Build a Travel Planner with Multi-AI Agents and LangGraph. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/iu1KDwcozME/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/iu1KDwcozME/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Travel Planner with Multi-AI Agents & LangGraph",
+        "problem_statement": "Travel planning requires coordination across multiple domains (flights, hotels, weather, itineraries) beyond single-agent capability.",
+        "objective": "Build a multi-agent travel planner using LangGraph that coordinates specialized AI agents for end-to-end trip planning.",
+        "tech_stack": [
+          "Python",
+          "LangGraph",
+          "LangChain",
+          "OpenAI API",
+          "Streamlit",
+          "Tools & Agents"
+        ],
+        "methodology": "LangGraph state machine with specialized agents (search, weather, itinerary, booking), tool integration, stateful conversation flow.",
+        "key_outcomes": [
+          "Multi-agent orchestration system",
+          "Automated trip itinerary generation",
+          "Tool-augmented AI planning",
+          "LangGraph state flow visualization"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=iu1KDwcozME",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agentic AI / LangGraph"
+      }
     },
     {
       "id": "do3WP-7BoFA",
       "title": "Project 53: Building an Intelligent Customer Support Agent with LangGraph",
       "youtube_url": "https://www.youtube.com/embed/do3WP-7BoFA",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Customer%20Support%20Agent",
-      "summary": "Hands-on project: Project 53: Building an Intelligent Customer Support Agent with LangGraph. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/do3WP-7BoFA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/do3WP-7BoFA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Intelligent Customer Support Agent with LangGraph",
+        "problem_statement": "Traditional chatbots fail at complex, multi-turn customer queries requiring reasoning and tool use.",
+        "objective": "Build a stateful intelligent customer support agent using LangGraph with memory and tool integration.",
+        "tech_stack": [
+          "Python",
+          "LangGraph",
+          "LangChain",
+          "OpenAI API",
+          "Streamlit",
+          "Memory"
+        ],
+        "methodology": "LangGraph agent with conditional routing, memory nodes for conversation history, tool-augmented responses, escalation logic.",
+        "key_outcomes": [
+          "Context-aware support agent",
+          "Multi-turn conversation management",
+          "Conditional routing logic",
+          "Production-ready agent architecture"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=do3WP-7BoFA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agentic AI / LangGraph"
+      }
     },
     {
       "id": "x24RvOM5zEc",
       "title": "Project 54: Building an AI Music Compositor with LangGraph & GEN-AI",
       "youtube_url": "https://www.youtube.com/embed/x24RvOM5zEc",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Music%20Compositor",
-      "summary": "Hands-on project: Project 54: Building an AI Music Compositor with LangGraph & GEN-AI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/x24RvOM5zEc/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/x24RvOM5zEc/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Music Compositor with LangGraph & GenAI",
+        "problem_statement": "Music composition requires multi-step creative decisions; AI can automate this complex sequential workflow.",
+        "objective": "Generate original music compositions using LangGraph to orchestrate multi-step GenAI creative pipeline.",
+        "tech_stack": [
+          "Python",
+          "LangGraph",
+          "LangChain",
+          "GenAI APIs",
+          "Music21",
+          "Streamlit"
+        ],
+        "methodology": "LangGraph workflow for genre selection, melody generation, harmonization, and arrangement using LLM-based composition agents.",
+        "key_outcomes": [
+          "End-to-end AI music generation",
+          "LangGraph creative workflow",
+          "Genre-specific composition",
+          "Exportable MIDI/audio output"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=x24RvOM5zEc",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Generative AI / Creative AI"
+      }
     },
     {
       "id": "LVtg2u83-0o",
       "title": "Master Prompt Engineering with LangChain & Python: A Complete Guide",
       "youtube_url": "https://www.youtube.com/embed/LVtg2u83-0o",
       "github_repo": "https://github.com/Chando0185/Master_Prompt_Engineering_with_LangChain_Python_A_Complete_Guide",
-      "summary": "Hands-on project: Master Prompt Engineering with LangChain & Python: A Complete Guide. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/LVtg2u83-0o/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/LVtg2u83-0o/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Master Prompt Engineering with LangChain & Python",
+        "problem_statement": "LLM output quality is highly sensitive to prompt design; systematic prompt engineering is a critical skill.",
+        "objective": "Provide a comprehensive guide to prompt engineering techniques using LangChain and Python.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "OpenAI API",
+          "Prompt Templates",
+          "Few-shot Learning"
+        ],
+        "methodology": "Covers zero-shot, few-shot, chain-of-thought, ReAct, and structured output prompting with LangChain PromptTemplate implementations.",
+        "key_outcomes": [
+          "Complete prompt engineering toolkit",
+          "LangChain prompt template mastery",
+          "Output quality improvement techniques",
+          "Reproducible prompt library"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=LVtg2u83-0o",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "LLM Engineering / Tutorial"
+      }
     },
     {
       "id": "8INn13l6RsI",
       "title": "Project 55: Build a Powerful Telegram Personal Assistant with n8n Today.",
       "youtube_url": "https://www.youtube.com/embed/8INn13l6RsI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Code%20Assistant",
-      "summary": "Hands-on project: Project 55: Build a Powerful Telegram Personal Assistant with n8n Today.. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/8INn13l6RsI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/8INn13l6RsI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Telegram Personal Assistant with n8n",
+        "problem_statement": "Personal productivity is bottlenecked by manual information retrieval and task management across apps.",
+        "objective": "Build a Telegram-integrated personal AI assistant using n8n automation workflows.",
+        "tech_stack": [
+          "n8n",
+          "Telegram Bot API",
+          "OpenAI API",
+          "Webhooks",
+          "HTTP Nodes"
+        ],
+        "methodology": "n8n workflow design with Telegram trigger, AI message processing node, conditional routing, multi-tool integration (calendar, notes).",
+        "key_outcomes": [
+          "Telegram AI personal assistant",
+          "No-code/low-code automation",
+          "Multi-service integration",
+          "24/7 automated task handling"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=8INn13l6RsI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Automation / GenAI"
+      }
     },
     {
       "id": "_1hi2dvapzY",
-      "title": "Project 56: Build a RAG System with DeepSeek R1 | Step by Step Guide | Lnagchain",
+      "title": "Project 56: Build a RAG System with DeepSeek R1 | Step by Step Guide | Langchain",
       "youtube_url": "https://www.youtube.com/embed/_1hi2dvapzY",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Youtube%20RAG",
-      "summary": "Hands-on project: Project 56: Build a RAG System with DeepSeek R1 | Step by Step Guide | Lnagchain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/_1hi2dvapzY/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/_1hi2dvapzY/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "RAG System with DeepSeek R1 & LangChain",
+        "problem_statement": "LLMs hallucinate and lack domain-specific knowledge; RAG grounds responses in real documents.",
+        "objective": "Build a Retrieval-Augmented Generation (RAG) system using DeepSeek R1 and LangChain for document Q&A.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "DeepSeek R1",
+          "FAISS",
+          "HuggingFace Embeddings",
+          "Streamlit"
+        ],
+        "methodology": "Document ingestion and chunking, vector embedding with FAISS, retriever-augmented DeepSeek R1 LLM for grounded Q&A.",
+        "key_outcomes": [
+          "Document-grounded Q&A system",
+          "FAISS vector retrieval",
+          "DeepSeek R1 integration",
+          "Hallucination-reduced responses"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=_1hi2dvapzY",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "RAG / LLM Engineering"
+      }
     },
     {
       "id": "R0LJqUKPrMA",
-      "title": "Project 57 : Logic Puzzle Solver Using OCR & Deepseek R1",
+      "title": "Project 57: Logic Puzzle Solver Using OCR & Deepseek R1",
       "youtube_url": "https://www.youtube.com/embed/R0LJqUKPrMA",
       "github_repo": "https://github.com/Chando0185/Logic_Puzzle_Solver",
-      "summary": "Hands-on project: Project 57 : Logic Puzzle Solver Using OCR & Deepseek R1. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/R0LJqUKPrMA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/R0LJqUKPrMA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Logic Puzzle Solver Using OCR & DeepSeek R1",
+        "problem_statement": "Solving printed logic puzzles programmatically requires both vision-based text extraction and reasoning.",
+        "objective": "Build a pipeline that reads logic puzzles from images via OCR and solves them using DeepSeek R1.",
+        "tech_stack": [
+          "Python",
+          "Tesseract OCR",
+          "DeepSeek R1",
+          "OpenCV",
+          "LangChain"
+        ],
+        "methodology": "Image preprocessing and OCR text extraction, puzzle parsing, DeepSeek R1 chain-of-thought reasoning for step-by-step solution.",
+        "key_outcomes": [
+          "Image-to-solution puzzle solver",
+          "OCR + LLM integration pipeline",
+          "DeepSeek R1 reasoning demo",
+          "Extensible to multiple puzzle types"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=R0LJqUKPrMA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Generative AI / Vision"
+      }
     },
     {
       "id": "sJ9kSzMbMRY",
-      "title": "Project 58: MERN Stack GEN-AI Project with Deepseek R1 & Groq  | Full-Stack AI-Powered Web App",
+      "title": "Project 58: MERN Stack GEN-AI Project with Deepseek R1 & Groq | Full-Stack AI-Powered Web App",
       "youtube_url": "https://www.youtube.com/embed/sJ9kSzMbMRY",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/GEN-AI%20Project",
-      "summary": "Hands-on project: Project 58: MERN Stack GEN-AI Project with Deepseek R1 & Groq  | Full-Stack AI-Powered Web App. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/sJ9kSzMbMRY/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/sJ9kSzMbMRY/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "MERN Stack GenAI App with DeepSeek R1 & Groq",
+        "problem_statement": "Modern AI applications require robust full-stack architectures combining scalable backends with reactive frontends.",
+        "objective": "Build a full-stack AI-powered web application using MERN stack with DeepSeek R1 and Groq API.",
+        "tech_stack": [
+          "MongoDB",
+          "Express.js",
+          "React",
+          "Node.js",
+          "DeepSeek R1",
+          "Groq API"
+        ],
+        "methodology": "React frontend for chat UI, Node.js/Express REST API backend, Groq-hosted DeepSeek R1 for LLM inference, MongoDB for chat history.",
+        "key_outcomes": [
+          "Production-grade full-stack AI app",
+          "Groq ultra-fast inference",
+          "Persistent chat history",
+          "Scalable MERN architecture"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=sJ9kSzMbMRY",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Full-Stack AI / GenAI"
+      }
     },
     {
       "id": "xpHXhkkXdXE",
-      "title": "Project 59 : Mall Customer Segmentation using K-Means Clustering | Machine Learning Project",
+      "title": "Project 59: Mall Customer Segmentation using K-Means Clustering | Machine Learning Project",
       "youtube_url": "https://www.youtube.com/embed/xpHXhkkXdXE",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Customer%20Segmentation",
-      "summary": "Hands-on project: Project 59 : Mall Customer Segmentation using K-Means Clustering | Machine Learning Project. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/xpHXhkkXdXE/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/xpHXhkkXdXE/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Mall Customer Segmentation Using K-Means",
+        "problem_statement": "Retailers lack data-driven customer grouping to target marketing campaigns effectively.",
+        "objective": "Segment mall customers by spending behavior and income using K-Means clustering.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "K-Means",
+          "Pandas",
+          "Seaborn",
+          "Matplotlib"
+        ],
+        "methodology": "Elbow method for optimal K selection, K-Means clustering on annual income and spending score, 2D/3D cluster visualization.",
+        "key_outcomes": [
+          "5 distinct customer segments",
+          "Elbow method K selection",
+          "Actionable marketing personas",
+          "Interactive cluster visualization"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=xpHXhkkXdXE",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Unsupervised Learning / Marketing"
+      }
     },
     {
       "id": "uDITS7qCxBg",
-      "title": "Project 60 : AI-Powered Medical Chatbot With Multimodel LLM Capabilities |Vision + Text Model | GROQ",
+      "title": "Project 60: AI-Powered Medical Chatbot With Multimodel LLM Capabilities |Vision + Text Model | GROQ",
       "youtube_url": "https://www.youtube.com/embed/uDITS7qCxBg",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Medical%20Imaging%20Diagnosis%20Agent",
-      "summary": "Hands-on project: Project 60 : AI-Powered Medical Chatbot With Multimodel LLM Capabilities |Vision + Text Model | GROQ. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/uDITS7qCxBg/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/uDITS7qCxBg/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI-Powered Medical Chatbot with Multimodal LLM",
+        "problem_statement": "Patients struggle to interpret medical symptoms; a multimodal AI can provide accessible preliminary guidance.",
+        "objective": "Build a medical chatbot using Groq's vision + text LLM to interpret both medical images and symptom text.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "LLaMA Vision",
+          "Streamlit",
+          "PIL",
+          "LangChain"
+        ],
+        "methodology": "Groq-hosted multimodal LLM integration, image + text unified prompt engineering, Streamlit chat interface with image upload.",
+        "key_outcomes": [
+          "Vision + text medical queries",
+          "Fast Groq LLM inference",
+          "Image-based symptom analysis",
+          "Accessible medical guidance tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=uDITS7qCxBg",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Multimodal AI"
+      }
     },
     {
       "id": "g_HhjKQXbcQ",
-      "title": "Project : 61  AI Answers Any YouTube Video Question!  (Instant Q&A from Transcripts)",
+      "title": "Project 61: AI Answers Any YouTube Video Question! (Instant Q&A from Transcripts)",
       "youtube_url": "https://www.youtube.com/embed/g_HhjKQXbcQ",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Youtube%20RAG",
-      "summary": "Hands-on project: Project : 61  AI Answers Any YouTube Video Question!  (Instant Q&A from Transcripts). Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/g_HhjKQXbcQ/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/g_HhjKQXbcQ/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI YouTube Video Q&A from Transcripts (RAG)",
+        "problem_statement": "Extracting specific information from long YouTube videos is time-consuming without intelligent search.",
+        "objective": "Build a RAG system that answers questions from YouTube video content using transcript extraction and LLM.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "YouTube Transcript API",
+          "FAISS",
+          "OpenAI/Groq API",
+          "Streamlit"
+        ],
+        "methodology": "YouTube transcript extraction, chunking and FAISS vectorization, retrieval-augmented LLM Q&A on video content.",
+        "key_outcomes": [
+          "Video content Q&A system",
+          "YouTube transcript RAG pipeline",
+          "Instant answers from any video",
+          "Source-cited responses"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=g_HhjKQXbcQ",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "RAG / LLM Engineering"
+      }
     },
     {
       "id": "gD_P5EL5Etc",
-      "title": "Project 62 : ANIME Movie Recommender System Using Langchain & LLM's",
+      "title": "Project 62: ANIME Movie Recommender System Using Langchain & LLM's",
       "youtube_url": "https://www.youtube.com/embed/gD_P5EL5Etc",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Anime%20Movie%20recommender%20system",
-      "summary": "Hands-on project: Project 62 : ANIME Movie Recommender System Using Langchain & LLM's. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/gD_P5EL5Etc/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/gD_P5EL5Etc/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Anime Movie Recommender Using LangChain & LLMs",
+        "problem_statement": "Anime fans struggle to discover new titles matching their specific taste across thousands of options.",
+        "objective": "Build an LLM-powered anime recommendation system using LangChain and semantic search.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "OpenAI/Groq API",
+          "FAISS",
+          "Streamlit",
+          "Anime Dataset"
+        ],
+        "methodology": "Anime metadata embedding with FAISS, LangChain retrieval chain, LLM-generated personalized recommendation narratives.",
+        "key_outcomes": [
+          "Semantic anime recommendations",
+          "LLM-generated recommendation explanations",
+          "Genre and mood-based filtering",
+          "Interactive chat interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=gD_P5EL5Etc",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Recommendation System / LLM"
+      }
     },
     {
       "id": "5XmEdvhmuaA",
-      "title": "Project 63 : Medical Insurance Charges Predictor Using FastAPI & Machine Learning  | Full Tutorial",
+      "title": "Project 63: Medical Insurance Charges Predictor Using FastAPI & Machine Learning",
       "youtube_url": "https://www.youtube.com/embed/5XmEdvhmuaA",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Medical%20Insurance%20Prediction",
-      "summary": "Hands-on project: Project 63 : Medical Insurance Charges Predictor Using FastAPI & Machine Learning  | Full Tutorial. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/5XmEdvhmuaA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/5XmEdvhmuaA/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Medical Insurance Cost Predictor Using FastAPI",
+        "problem_statement": "Insurance premium estimation is opaque; ML-based tools can make cost prediction transparent and accessible.",
+        "objective": "Predict medical insurance charges using patient demographics via a FastAPI-served ML model.",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "Scikit-learn",
+          "Pydantic",
+          "Pandas",
+          "Uvicorn"
+        ],
+        "methodology": "Feature engineering on insurance dataset, regression model training, FastAPI endpoint with Pydantic validation, Swagger UI docs.",
+        "key_outcomes": [
+          "Insurance charge prediction API",
+          "FastAPI with auto-generated Swagger docs",
+          "BMI & smoking risk factor analysis",
+          "RESTful ML deployment"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=5XmEdvhmuaA",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / API Development"
+      }
     },
     {
       "id": "Ywy_GuENtQQ",
-      "title": "Project 64 :  Calories Burnt Prediction Using FastAPI & Machine Learning | Full Deployment Guide",
+      "title": "Project 64: Calories Burnt Prediction Using FastAPI & Machine Learning | Full Deployment Guide",
       "youtube_url": "https://www.youtube.com/embed/Ywy_GuENtQQ",
       "github_repo": "https://github.com/Chando0185/Calories_Burnt_Prediction",
-      "summary": "Hands-on project: Project 64 :  Calories Burnt Prediction Using FastAPI & Machine Learning | Full Deployment Guide. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/Ywy_GuENtQQ/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/Ywy_GuENtQQ/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Calories Burnt Prediction Using FastAPI & ML",
+        "problem_statement": "Fitness tracking apps need accurate calorie burn estimates to guide user exercise planning.",
+        "objective": "Predict calories burned during exercise using physiological parameters via a FastAPI ML service.",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "XGBoost",
+          "Scikit-learn",
+          "Pydantic",
+          "Uvicorn"
+        ],
+        "methodology": "Exercise and biometric feature engineering, XGBoost regressor training, FastAPI service deployment with full Swagger documentation.",
+        "key_outcomes": [
+          "Accurate calorie burn prediction",
+          "FastAPI deployment guide",
+          "XGBoost regression model",
+          "Fitness app integration ready"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=Ywy_GuENtQQ",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Health & Fitness / API Development"
+      }
     },
     {
       "id": "HvMokkugzVM",
-      "title": "Project 65 : Autism Spectrum Disorder Prediction Using Machine Learning | AI in Healthcare",
+      "title": "Project 65: Autism Spectrum Disorder Prediction Using Machine Learning | AI in Healthcare",
       "youtube_url": "https://www.youtube.com/embed/HvMokkugzVM",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Autism%20Prediction",
-      "summary": "Hands-on project: Project 65 : Autism Spectrum Disorder Prediction Using Machine Learning | AI in Healthcare. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/HvMokkugzVM/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/HvMokkugzVM/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Autism Spectrum Disorder Prediction Using ML",
+        "problem_statement": "ASD diagnosis is complex and often delayed; ML-based screening tools can support earlier identification.",
+        "objective": "Classify ASD likelihood from behavioral screening questionnaire data using machine learning.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Random Forest",
+          "Pandas",
+          "Streamlit",
+          "ASD Dataset"
+        ],
+        "methodology": "ASD screening dataset preprocessing, class imbalance handling, Random Forest training, SHAP interpretation, Streamlit deployment.",
+        "key_outcomes": [
+          "ASD screening classifier",
+          "Behavioral feature importance",
+          "SHAP explainability",
+          "Clinical decision support tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=HvMokkugzVM",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Medical AI"
+      }
     },
     {
       "id": "ELFwr69odmQ",
-      "title": "Project 67 : Groq Whisper Transcriber Application | GEN-AI Project",
+      "title": "Project 67: Groq Whisper Transcriber Application | GEN-AI Project",
       "youtube_url": "https://www.youtube.com/embed/ELFwr69odmQ",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Groq%20Whisper%20Transcriber",
-      "summary": "Hands-on project: Project 67 : Groq Whisper Transcriber Application | GEN-AI Project. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/ELFwr69odmQ/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/ELFwr69odmQ/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Groq Whisper Transcriber Application",
+        "problem_statement": "Audio transcription at scale requires fast, accurate speech-to-text with minimal latency.",
+        "objective": "Build an audio transcription application using Groq's hosted Whisper model for ultra-fast speech-to-text.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "Whisper",
+          "Streamlit",
+          "Audio Processing"
+        ],
+        "methodology": "Audio file upload handling, Groq Whisper API integration for transcription, Streamlit interface with downloadable transcript output.",
+        "key_outcomes": [
+          "Ultra-fast audio transcription",
+          "Groq-accelerated Whisper inference",
+          "Multi-format audio support",
+          "Downloadable transcript output"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=ELFwr69odmQ",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Speech AI / GenAI"
+      }
     },
     {
       "id": "MvfQq7E8X4Q",
       "title": "Project 68: MediScan AI | Smart Medical Report Analyzer | GenAI Project using Python",
       "youtube_url": "https://www.youtube.com/embed/MvfQq7E8X4Q",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Medical_Report_Analyzer",
-      "summary": "Hands-on project: Project 68: MediScan AI | Smart Medical Report Analyzer | GenAI Project using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/MvfQq7E8X4Q/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/MvfQq7E8X4Q/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "MediScan AI – Smart Medical Report Analyzer",
+        "problem_statement": "Medical reports are complex and difficult for patients to interpret without clinical expertise.",
+        "objective": "Build an AI system that analyzes medical reports and explains findings in plain language.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "LangChain",
+          "PDF Parsing",
+          "Streamlit",
+          "Vision LLM"
+        ],
+        "methodology": "PDF medical report ingestion, LLM-based medical entity extraction, plain-language explanation generation, Streamlit patient interface.",
+        "key_outcomes": [
+          "Medical report plain-language summaries",
+          "Automated finding extraction",
+          "Patient-facing explainer tool",
+          "PDF report processing pipeline"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=MvfQq7E8X4Q",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / GenAI"
+      }
     },
     {
       "id": "PsXcY99QMsI",
-      "title": "Project 69: Football Player Face Recognition using LLaMA 4 & Groq API | AI Sports Vision Project!",
+      "title": "Project 69: Football Player Face Recognition using LLaMA 4 & Groq API | AI Sports Vision Project",
       "youtube_url": "https://www.youtube.com/embed/PsXcY99QMsI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/LLMA%204%20Football%20Player%20Detection",
-      "summary": "Hands-on project: Project 69: Football Player Face Recognition using LLaMA 4 & Groq API | AI Sports Vision Project!. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/PsXcY99QMsI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/PsXcY99QMsI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Football Player Face Recognition Using LLaMA 4",
+        "problem_statement": "Sports vision AI requires player identification from images to automate broadcast and analytics tasks.",
+        "objective": "Recognize football player faces and retrieve their statistics using LLaMA 4's vision capabilities via Groq.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "LLaMA 4",
+          "OpenCV",
+          "Streamlit",
+          "Vision Model"
+        ],
+        "methodology": "Player image upload, LLaMA 4 vision model for face recognition, player profile retrieval, Streamlit sports analytics interface.",
+        "key_outcomes": [
+          "AI football player recognition",
+          "LLaMA 4 vision integration",
+          "Player stats retrieval",
+          "Sports analytics application"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=PsXcY99QMsI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Sports AI / Computer Vision"
+      }
     },
     {
       "id": "UpCR_M8qzo8",
-      "title": "Project 70: NutriNavigator : Personalized Diet, Restaurant & Workout Recommendations Using AI",
+      "title": "Project 70: NutriNavigator: Personalized Diet, Restaurant & Workout Recommendations Using AI",
       "youtube_url": "https://www.youtube.com/embed/UpCR_M8qzo8",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Book%20Recommendations%20System",
-      "summary": "Hands-on project: Project 70: NutriNavigator : Personalized Diet, Restaurant & Workout Recommendations Using AI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/UpCR_M8qzo8/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/UpCR_M8qzo8/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "NutriNavigator – AI-Powered Diet & Fitness Planner",
+        "problem_statement": "Personalized nutrition and fitness advice requires expert knowledge that most people can't access affordably.",
+        "objective": "Build an AI-powered nutrition navigator providing personalized diet, restaurant, and workout recommendations.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "Groq API",
+          "Streamlit",
+          "Nutritional APIs"
+        ],
+        "methodology": "User profile intake, LLM-based personalized diet plan generation, restaurant recommendation integration, workout plan generation.",
+        "key_outcomes": [
+          "Personalized diet plan generator",
+          "Restaurant recommendation engine",
+          "Workout plan AI agent",
+          "Unified health companion app"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=UpCR_M8qzo8",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Health & Fitness / GenAI"
+      }
     },
     {
       "id": "VssCrZ8fjJY",
-      "title": "Project 71 : Auto MCQ Generator from Text & PDF using Groq's LLM & LangChain",
+      "title": "Project 71: Auto MCQ Generator from Text & PDF using Groq's LLM & LangChain",
       "youtube_url": "https://www.youtube.com/embed/VssCrZ8fjJY",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/MCQ%20Generator",
-      "summary": "Hands-on project: Project 71 : Auto MCQ Generator from Text & PDF using Groq's LLM & LangChain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/VssCrZ8fjJY/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/VssCrZ8fjJY/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Auto MCQ Generator from Text & PDF Using LLMs",
+        "problem_statement": "Educators spend significant time creating assessment questions; AI can automate this from source material.",
+        "objective": "Automatically generate multiple-choice questions from text or PDF content using Groq's LLM and LangChain.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "Groq API",
+          "PDF Parsing",
+          "Streamlit",
+          "Prompt Engineering"
+        ],
+        "methodology": "Document ingestion, LangChain prompt chain for MCQ generation, difficulty level control, Streamlit export interface.",
+        "key_outcomes": [
+          "Automated MCQ generation pipeline",
+          "Configurable difficulty levels",
+          "PDF and text input support",
+          "Exportable quiz output"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=VssCrZ8fjJY",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "EdTech / Generative AI"
+      }
     },
     {
       "id": "C6ysLoUU9Sk",
-      "title": "Project 72 : Carotid Artery Segmentation Using U-NET | Deep Learning in Medical Imaging",
+      "title": "Project 72: Carotid Artery Segmentation Using U-NET | Deep Learning in Medical Imaging",
       "youtube_url": "https://www.youtube.com/embed/C6ysLoUU9Sk",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Carotid%20Segmentation",
-      "summary": "Hands-on project: Project 72 : Carotid Artery Segmentation Using U-NET | Deep Learning in Medical Imaging. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/C6ysLoUU9Sk/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/C6ysLoUU9Sk/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Carotid Artery Segmentation Using U-Net",
+        "problem_statement": "Manual segmentation of carotid artery from ultrasound images is time-consuming and operator-dependent.",
+        "objective": "Automate carotid artery segmentation from medical images using U-Net deep learning architecture.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "U-Net",
+          "OpenCV",
+          "Medical Image Dataset"
+        ],
+        "methodology": "U-Net encoder-decoder architecture for pixel-wise segmentation, Dice loss optimization, IoU and Dice coefficient evaluation.",
+        "key_outcomes": [
+          "Pixel-accurate artery segmentation",
+          "U-Net medical imaging model",
+          "Dice coefficient > 0.90",
+          "Clinical diagnostic support"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=C6ysLoUU9Sk",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / Medical Imaging"
+      }
     },
     {
       "id": "3Au99Qmn4_c",
-      "title": "Project 73 : Image Compression using Principle Component Analysis",
+      "title": "Project 73: Image Compression using Principle Component Analysis",
       "youtube_url": "https://www.youtube.com/embed/3Au99Qmn4_c",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/PCA_Image_Compression",
-      "summary": "Hands-on project: Project 73 : Image Compression using Principle Component Analysis. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/3Au99Qmn4_c/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/3Au99Qmn4_c/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Image Compression Using Principal Component Analysis",
+        "problem_statement": "High-resolution images consume significant storage; PCA-based compression reduces size while preserving visual quality.",
+        "objective": "Demonstrate image compression using PCA dimensionality reduction with controllable quality-size tradeoff.",
+        "tech_stack": [
+          "Python",
+          "NumPy",
+          "Scikit-learn",
+          "Matplotlib",
+          "PIL",
+          "PCA"
+        ],
+        "methodology": "Image decomposed into RGB channels, PCA applied per channel with variable n_components, reconstructed and compared with original.",
+        "key_outcomes": [
+          "Tunable compression ratio",
+          "Visual quality vs. component count analysis",
+          "PCA dimensionality reduction demo",
+          "Compression ratio metrics"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=3Au99Qmn4_c",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Computer Vision / Mathematics"
+      }
     },
     {
       "id": "QqEdSk98Wqs",
-      "title": "Project 74 : DDoS Attack Classification using Machine Learning | Step-by-Step Tutorial",
+      "title": "Project 74: DDoS Attack Classification using Machine Learning | Step-by-Step Tutorial",
       "youtube_url": "https://www.youtube.com/embed/QqEdSk98Wqs",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/DDos%20Attack",
-      "summary": "Hands-on project: Project 74 : DDoS Attack Classification using Machine Learning | Step-by-Step Tutorial. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/QqEdSk98Wqs/maxresdefault.jpg"
-    },
-    {
-      "id": "yx7I7RErvsQ",
-      "title": "Smart Environment Scanner Ideas for Blind People Using Raspberry Pi + Python + IoT",
-      "youtube_url": "https://www.youtube.com/embed/yx7I7RErvsQ",
-      "github_repo": "https://github.com/Chando0185/Smart_Environment_Scanner_Ideas_for_Blind_People",
-      "summary": "Hands-on project: Smart Environment Scanner Ideas for Blind People Using Raspberry Pi + Python + IoT. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/yx7I7RErvsQ/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/QqEdSk98Wqs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "DDoS Attack Classification Using Machine Learning",
+        "problem_statement": "DDoS attacks cripple network infrastructure; ML-based traffic classification enables real-time defense.",
+        "objective": "Classify network traffic as benign or DDoS attack type using machine learning on network flow features.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "Pandas",
+          "Seaborn",
+          "CICDDoS Dataset"
+        ],
+        "methodology": "Network traffic feature extraction, handling class imbalance, multi-class attack classification, model evaluation with precision/recall.",
+        "key_outcomes": [
+          "Multi-class DDoS attack detection",
+          "Real-time traffic classification",
+          "High detection accuracy",
+          "Feature importance for intrusion types"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=QqEdSk98Wqs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Cybersecurity / Network AI"
+      }
     },
     {
       "id": "WsUIOt-JO8A",
       "title": "Project 75: Amazon Finance RAG System Using Python & Langchain",
       "youtube_url": "https://www.youtube.com/embed/WsUIOt-JO8A",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Finance%20RAG",
-      "summary": "Hands-on project: Project 75: Amazon Finance RAG System Using Python & Langchain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/WsUIOt-JO8A/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/WsUIOt-JO8A/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Amazon Finance RAG System Using LangChain",
+        "problem_statement": "Financial analysts need instant, accurate answers from dense corporate financial documents.",
+        "objective": "Build a RAG-based Q&A system over Amazon's financial reports using LangChain and vector databases.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "FAISS",
+          "OpenAI/Groq API",
+          "PyPDF2",
+          "Streamlit"
+        ],
+        "methodology": "Amazon 10-K/annual report ingestion, chunking and vector embedding with FAISS, retrieval-augmented LLM for financial Q&A.",
+        "key_outcomes": [
+          "Financial document Q&A system",
+          "RAG-grounded financial analysis",
+          "Source-cited responses",
+          "Scalable to any financial report"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=WsUIOt-JO8A",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Finance / RAG"
+      }
     },
     {
       "id": "shU6Qw9G_5Q",
       "title": "Project 76: Pharmaceutical Query RAG System Using Python & Langchain",
       "youtube_url": "https://www.youtube.com/embed/shU6Qw9G_5Q",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Youtube%20RAG",
-      "summary": "Hands-on project: Project 76: Pharmaceutical Query RAG System Using Python & Langchain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/shU6Qw9G_5Q/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/shU6Qw9G_5Q/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Pharmaceutical Query RAG System Using LangChain",
+        "problem_statement": "Healthcare professionals need fast, reliable answers from vast pharmaceutical knowledge bases.",
+        "objective": "Build a RAG system for pharmaceutical Q&A using LangChain and vector search on drug databases.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "FAISS",
+          "Groq API",
+          "Pharma Documents",
+          "Streamlit"
+        ],
+        "methodology": "Pharmaceutical document ingestion, semantic chunking and vectorization, RAG pipeline with Groq LLM for domain-specific Q&A.",
+        "key_outcomes": [
+          "Pharmaceutical knowledge Q&A",
+          "RAG-grounded drug information",
+          "Hallucination-reduced medical responses",
+          "Clinician-friendly interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=shU6Qw9G_5Q",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / RAG"
+      }
     },
     {
       "id": "PFr-FI_akV4",
       "title": "Project 77: AI-powered Agriculture Chatbot Using Python & Flask",
       "youtube_url": "https://www.youtube.com/embed/PFr-FI_akV4",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Agriculture%20ChatBot",
-      "summary": "Hands-on project: Project 77: AI-powered Agriculture Chatbot Using Python & Flask. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/PFr-FI_akV4/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/PFr-FI_akV4/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI-Powered Agriculture Chatbot Using Flask",
+        "problem_statement": "Farmers in remote areas lack access to expert agronomic advice for crop management decisions.",
+        "objective": "Build an AI agriculture chatbot that provides expert farming advice using LLM and domain knowledge.",
+        "tech_stack": [
+          "Python",
+          "Flask",
+          "LangChain",
+          "Groq API",
+          "HTML/CSS/JS",
+          "AgriKnowledge Base"
+        ],
+        "methodology": "Agricultural domain knowledge base construction, LangChain-based chatbot with RAG, Flask-served multi-turn chat interface.",
+        "key_outcomes": [
+          "Expert agronomic advice chatbot",
+          "Crop disease Q&A",
+          "Flask web deployment",
+          "Rural-accessible advisory tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=PFr-FI_akV4",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agriculture / Conversational AI"
+      }
     },
     {
       "id": "5hLAnU3y4U8",
-      "title": "Project 78 : Build an AI Data Analyst Chatbot with Python | Automate Data Insights in Minutes!",
+      "title": "Project 78: Build an AI Data Analyst Chatbot with Python | Automate Data Insights in Minutes!",
       "youtube_url": "https://www.youtube.com/embed/5hLAnU3y4U8",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
-      "summary": "Hands-on project: Project 78 : Build an AI Data Analyst Chatbot with Python | Automate Data Insights in Minutes!. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/5hLAnU3y4U8/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/5hLAnU3y4U8/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Data Analyst Chatbot with Python",
+        "problem_statement": "Business teams waste hours on manual data analysis; an AI chatbot can automate insight generation.",
+        "objective": "Build an AI data analyst chatbot that accepts CSV data and generates insights through natural language queries.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "Groq API",
+          "Pandas",
+          "Matplotlib",
+          "Streamlit"
+        ],
+        "methodology": "CSV data ingestion, LangChain pandas agent for natural language data queries, automated chart generation, Streamlit interface.",
+        "key_outcomes": [
+          "Natural language data analysis",
+          "Auto-generated charts from queries",
+          "Pandas agent integration",
+          "Self-service analytics tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=5hLAnU3y4U8",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Data Analytics / GenAI"
+      }
     },
     {
       "id": "EQAcuUXuY80",
       "title": "Project 79: Next-Gen AI Code Assistant | Groq x Python Full Project",
       "youtube_url": "https://www.youtube.com/embed/EQAcuUXuY80",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Code%20Assistant",
-      "summary": "Hands-on project: Project 79: Next-Gen AI Code Assistant | Groq x Python Full Project. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/EQAcuUXuY80/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/EQAcuUXuY80/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Next-Gen AI Code Assistant with Groq & Python",
+        "problem_statement": "Developers need intelligent coding assistants that understand context, debug code, and explain solutions.",
+        "objective": "Build an AI-powered code assistant using Groq's ultra-fast LLM for real-time code help.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "LLaMA/Mixtral",
+          "Streamlit",
+          "Syntax Highlighting"
+        ],
+        "methodology": "Groq-hosted LLM with code-optimized model, streaming response interface, multi-language support, Streamlit code editor UI.",
+        "key_outcomes": [
+          "Real-time AI coding assistance",
+          "Groq ultra-fast code generation",
+          "Multi-language support",
+          "Debug, explain, and generate code"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=EQAcuUXuY80",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Developer Tools / GenAI"
+      }
     },
     {
       "id": "NCAJdvq2ySs",
-      "title": "Project 80: Build an AI Amazon E-commerce Chatbot with Redis, LangChain & Groq (Step-by-Step)",
+      "title": "Project 80: Build an AI Amazon E-commerce Chatbot with Redis, LangChain & Groq",
       "youtube_url": "https://www.youtube.com/embed/NCAJdvq2ySs",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20E-Commerce%20Chatbot",
-      "summary": "Hands-on project: Project 80: Build an AI Amazon E-commerce Chatbot with Redis, LangChain & Groq (Step-by-Step). Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/NCAJdvq2ySs/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/NCAJdvq2ySs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Amazon E-Commerce Chatbot with Redis & LangChain",
+        "problem_statement": "E-commerce platforms need personalized, memory-capable chatbots that maintain conversation context.",
+        "objective": "Build a context-aware e-commerce chatbot with Redis-backed memory using LangChain and Groq.",
+        "tech_stack": [
+          "Python",
+          "LangChain",
+          "Groq API",
+          "Redis",
+          "Streamlit",
+          "Amazon Dataset"
+        ],
+        "methodology": "Redis conversation memory integration, LangChain chat chain with product retrieval, Groq LLM inference, Streamlit chat UI.",
+        "key_outcomes": [
+          "Context-aware shopping assistant",
+          "Redis persistent conversation memory",
+          "Product recommendation integration",
+          "Fast Groq LLM responses"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=NCAJdvq2ySs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "E-Commerce / Conversational AI"
+      }
     },
     {
       "id": "UXsyyDsWWSs",
-      "title": "Project 81 : Build an AI Learning Assistant with Flask & Groq API | Async Python + Markdown to HTML",
+      "title": "Project 81: Build an AI Learning Assistant with Flask & Groq API | Async Python + Markdown to HTML",
       "youtube_url": "https://www.youtube.com/embed/UXsyyDsWWSs",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
-      "summary": "Hands-on project: Project 81 : Build an AI Learning Assistant with Flask & Groq API | Async Python + Markdown to HTML. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/UXsyyDsWWSs/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/UXsyyDsWWSs/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Learning Assistant with Flask & Groq API",
+        "problem_statement": "Students need personalized, always-available learning companions to complement traditional education.",
+        "objective": "Build an async AI learning assistant with markdown-to-HTML rendering using Flask and Groq.",
+        "tech_stack": [
+          "Python",
+          "Flask",
+          "Groq API",
+          "Async Python",
+          "Markdown",
+          "HTML/CSS/JS"
+        ],
+        "methodology": "Async Flask routes for non-blocking LLM calls, Groq streaming responses, server-side markdown-to-HTML conversion, chat UI.",
+        "key_outcomes": [
+          "Async streaming AI responses",
+          "Rich markdown learning content",
+          "Flask-deployed learning app",
+          "Personalized tutoring experience"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=UXsyyDsWWSs",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "EdTech / Generative AI"
+      }
     },
     {
       "id": "M14U2SJX3_c",
-      "title": "Project 82 :  AI-Powered Medical Imaging Diagnosis Agent | Faster & Smarter Healthcare",
+      "title": "Project 82: AI-Powered Medical Imaging Diagnosis Agent | Faster & Smarter Healthcare",
       "youtube_url": "https://www.youtube.com/embed/M14U2SJX3_c",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Medical%20Imaging%20Diagnosis%20Agent",
-      "summary": "Hands-on project: Project 82 :  AI-Powered Medical Imaging Diagnosis Agent | Faster & Smarter Healthcare. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/M14U2SJX3_c/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/M14U2SJX3_c/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Medical Imaging Diagnosis Agent",
+        "problem_statement": "Medical imaging interpretation requires specialist expertise that is scarce in many regions globally.",
+        "objective": "Build an AI agent that analyzes medical images and provides preliminary diagnostic insights.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "LLaMA Vision",
+          "Streamlit",
+          "LangChain Agents",
+          "PIL"
+        ],
+        "methodology": "Medical image upload, multimodal LLM analysis, structured diagnostic report generation, agent-based follow-up Q&A.",
+        "key_outcomes": [
+          "AI-assisted medical image diagnosis",
+          "Multimodal vision + text agent",
+          "Structured diagnostic reporting",
+          "Accessible global healthcare tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=M14U2SJX3_c",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Multimodal AI"
+      }
     },
     {
       "id": "tAp9zlDPFds",
-      "title": "Project 83 :  AI Breakup Recovery Chatbot | Flask + Groq + Agno| Therapist,Closure & Planner Agents",
+      "title": "Project 83: AI Breakup Recovery Chatbot | Flask + Groq + Agno | Therapist, Closure & Planner Agents",
       "youtube_url": "https://www.youtube.com/embed/tAp9zlDPFds",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Breakup%20Recovery%20Squad%20Agent",
-      "summary": "Hands-on project: Project 83 :  AI Breakup Recovery Chatbot | Flask + Groq + Agno| Therapist,Closure & Planner Agents. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/tAp9zlDPFds/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/tAp9zlDPFds/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Breakup Recovery Chatbot with Multi-Agents",
+        "problem_statement": "Emotional support during breakups is inaccessible 24/7; AI agents can provide structured recovery guidance.",
+        "objective": "Build a multi-agent AI chatbot with therapist, closure, and planner agents using Agno and Groq.",
+        "tech_stack": [
+          "Python",
+          "Flask",
+          "Groq API",
+          "Agno Framework",
+          "Multi-Agent Architecture"
+        ],
+        "methodology": "Three specialized agents (therapist, closure, action planner) orchestrated via Agno, Flask-served chat with agent routing.",
+        "key_outcomes": [
+          "Multi-agent emotional support system",
+          "Specialized therapist/planner agents",
+          "Agno multi-agent framework demo",
+          "Compassionate AI interaction design"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=tAp9zlDPFds",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agentic AI / Mental Health"
+      }
     },
     {
       "id": "5kptJs9g7sM",
-      "title": "Project 84 : Build an AI Research Assistant with Python + Groq API (Step-by-Step Tutorial)",
+      "title": "Project 84: Build an AI Research Assistant with Python + Groq API",
       "youtube_url": "https://www.youtube.com/embed/5kptJs9g7sM",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Code%20Assistant",
-      "summary": "Hands-on project: Project 84 : Build an AI Research Assistant with Python + Groq API (Step-by-Step Tutorial). Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/5kptJs9g7sM/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/5kptJs9g7sM/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AI Research Assistant with Python & Groq API",
+        "problem_statement": "Academic researchers spend excessive time searching, summarizing, and synthesizing literature.",
+        "objective": "Build an AI research assistant that automates literature search, summarization, and synthesis using Groq.",
+        "tech_stack": [
+          "Python",
+          "Groq API",
+          "LangChain",
+          "Arxiv API",
+          "Streamlit",
+          "FAISS"
+        ],
+        "methodology": "Arxiv paper retrieval, RAG-based paper summarization, Groq LLM synthesis across papers, Streamlit research dashboard.",
+        "key_outcomes": [
+          "Automated literature review",
+          "Multi-paper synthesis",
+          "Citation-ready summaries",
+          "Research gap identification"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=5kptJs9g7sM",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Research AI / GenAI"
+      }
     },
     {
       "id": "3zgTukQndZU",
-      "title": "Project 85: Building a Multi-Agent AI Orchestrator with LangGraph, Flask | J.A.R.V.I.S Assistant.",
+      "title": "Project 85: Building a Multi-Agent AI Orchestrator with LangGraph, Flask | J.A.R.V.I.S Assistant",
       "youtube_url": "https://www.youtube.com/embed/3zgTukQndZU",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Teacher%20Agent",
-      "summary": "Hands-on project: Project 85: Building a Multi-Agent AI Orchestrator with LangGraph, Flask | J.A.R.V.I.S Assistant.. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/3zgTukQndZU/maxresdefault.jpg"
-    },
-    {
-      "id": "BDijAxBcoKE",
-      "title": "Ultimate AI Engineer Roadmap for 2025 \u00fb From Coding to AI Agent",
-      "youtube_url": "https://www.youtube.com/embed/BDijAxBcoKE",
-      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Teacher%20Agent",
-      "summary": "Hands-on project: Ultimate AI Engineer Roadmap for 2025 \u00fb From Coding to AI Agent. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/BDijAxBcoKE/maxresdefault.jpg"
-    },
-    {
-      "id": "Su7z6sR66Pw",
-      "title": "Hands-Free Servo Control l  AI + Arduino | Control Hardware with Computer Vision",
-      "youtube_url": "https://www.youtube.com/embed/Su7z6sR66Pw",
-      "github_repo": "https://github.com/Chando0185/Hands_Free_Servo_Control_l_AI_Arduino",
-      "summary": "Hands-on project: Hands-Free Servo Control l  AI + Arduino | Control Hardware with Computer Vision. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/Su7z6sR66Pw/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/3zgTukQndZU/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Multi-Agent AI Orchestrator – J.A.R.V.I.S with LangGraph",
+        "problem_statement": "Complex user tasks require coordinated multi-agent systems beyond single LLM capabilities.",
+        "objective": "Build a J.A.R.V.I.S-style multi-agent AI orchestrator using LangGraph and Flask.",
+        "tech_stack": [
+          "Python",
+          "LangGraph",
+          "LangChain",
+          "Flask",
+          "Groq API",
+          "Multi-Agent System"
+        ],
+        "methodology": "LangGraph supervisor agent routing tasks to specialized sub-agents (research, code, web, calendar), Flask-served unified interface.",
+        "key_outcomes": [
+          "Multi-agent task orchestration",
+          "Supervisor + specialist agent design",
+          "LangGraph workflow visualization",
+          "Extensible JARVIS-like assistant"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=3zgTukQndZU",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Agentic AI / LangGraph"
+      }
     },
     {
       "id": "9ZuZjs9ITJ8",
       "title": "Project 86: Password Strength Classification with ML | Complete Guide + Code",
       "youtube_url": "https://www.youtube.com/embed/9ZuZjs9ITJ8",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Checking%20Password%20Strength",
-      "summary": "Hands-on project: Project 86: Password Strength Classification with ML | Complete Guide + Code. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/9ZuZjs9ITJ8/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/9ZuZjs9ITJ8/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Password Strength Classification Using ML",
+        "problem_statement": "Weak passwords remain a top cybersecurity vulnerability; automated strength classification guides users to safer practices.",
+        "objective": "Build a machine learning classifier that evaluates password strength (weak/medium/strong) from character-level features.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "Random Forest",
+          "Feature Engineering",
+          "Streamlit"
+        ],
+        "methodology": "Password entropy and pattern feature extraction, multi-class classification training, Streamlit real-time password evaluator.",
+        "key_outcomes": [
+          "Real-time password strength scoring",
+          "Character-level feature engineering",
+          "Three-tier classification model",
+          "Security-focused UX tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=9ZuZjs9ITJ8",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Cybersecurity / ML"
+      }
     },
     {
       "id": "qaa9UhyII1w",
       "title": "Project 87: Build an Image Scraper Web App Using Flask, MongoDB | Python Web Scraping Tutorial",
       "youtube_url": "https://www.youtube.com/embed/qaa9UhyII1w",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Image%20Scraping",
-      "summary": "Hands-on project: Project 87: Build an Image Scraper Web App Using Flask, MongoDB | Python Web Scraping Tutorial. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/qaa9UhyII1w/maxresdefault.jpg"
-    },
-    {
-      "id": "_OCCNXKsIY0",
-      "title": "100+ AI, ML, Data Science & GenAI Projects That Can Get You Hired!",
-      "youtube_url": "https://www.youtube.com/embed/_OCCNXKsIY0",
-      "github_repo": "https://github.com/Chando0185/100_AI_ML_Data_Science_GenAI_Projects_That_Can_Get_You_Hired",
-      "summary": "Hands-on project: 100+ AI, ML, Data Science & GenAI Projects That Can Get You Hired!. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/_OCCNXKsIY0/maxresdefault.jpg"
-    },
-    {
-      "id": "a61JklH7an4",
-      "title": "Foodie \u00fb Swiggy Like Online Food Ordering App (React + Firebase) | (NO CODING) | Antrigravity",
-      "youtube_url": "https://www.youtube.com/embed/a61JklH7an4",
-      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Language_Translation_App",
-      "summary": "Hands-on project: Foodie \u00fb Swiggy Like Online Food Ordering App (React + Firebase) | (NO CODING) | Antrigravity. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/a61JklH7an4/maxresdefault.jpg"
-    },
-    {
-      "id": "VN9uQPNJ5XA",
-      "title": "Build Flipkart-Style eCommerce Website WITHOUT Coding | Antigravity + Firebase",
-      "youtube_url": "https://www.youtube.com/embed/VN9uQPNJ5XA",
-      "github_repo": "https://github.com/Chando0185/Build_Flipkart_Style_eCommerce_Website_WITHOUT_Coding",
-      "summary": "Hands-on project: Build Flipkart-Style eCommerce Website WITHOUT Coding | Antigravity + Firebase. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/VN9uQPNJ5XA/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/qaa9UhyII1w/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Image Scraper Web App Using Flask & MongoDB",
+        "problem_statement": "Collecting domain-specific image datasets manually is laborious; automated scraping accelerates ML data collection.",
+        "objective": "Build a web scraping application that collects and stores images from search queries using Flask and MongoDB.",
+        "tech_stack": [
+          "Python",
+          "Flask",
+          "MongoDB",
+          "BeautifulSoup",
+          "Requests",
+          "HTML/CSS"
+        ],
+        "methodology": "Web scraping pipeline with BeautifulSoup, image URL collection and downloading, MongoDB storage, Flask UI for query input.",
+        "key_outcomes": [
+          "Automated image dataset collection",
+          "MongoDB image storage pipeline",
+          "Flask web scraping interface",
+          "Scalable to any search query"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=qaa9UhyII1w",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Data Engineering / Web Scraping"
+      }
     },
     {
       "id": "2SDXjSWLD1w",
-      "title": "Project 88 : I Built an AutoCorrect System in Python (Like Grammarly!) | NLP | NLTK",
+      "title": "Project 88: I Built an AutoCorrect System in Python (Like Grammarly!) | NLP | NLTK",
       "youtube_url": "https://www.youtube.com/embed/2SDXjSWLD1w",
       "github_repo": "https://github.com/Chando0185/I_Built_an_AutoCorrect_System_in_Python_Like_Grammarly",
-      "summary": "Hands-on project: Project 88 : I Built an AutoCorrect System in Python (Like Grammarly!) | NLP | NLTK. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/2SDXjSWLD1w/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/2SDXjSWLD1w/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "AutoCorrect System in Python (Like Grammarly!)",
+        "problem_statement": "Spelling errors degrade text quality; Levenshtein-based autocorrect mimics Grammarly-style correction.",
+        "objective": "Build an NLP-powered autocorrect system using minimum edit distance and word frequency models.",
+        "tech_stack": [
+          "Python",
+          "NLTK",
+          "NumPy",
+          "Streamlit",
+          "Corpus-based Language Model"
+        ],
+        "methodology": "Word frequency model from large corpus, Levenshtein edit distance for candidate generation, probability-ranked autocorrection.",
+        "key_outcomes": [
+          "Grammarly-like spelling correction",
+          "Edit distance algorithm",
+          "Corpus-based word probability model",
+          "Real-time correction interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=2SDXjSWLD1w",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "NLP / Text Processing"
+      }
     },
     {
       "id": "_CjhFrweZaI",
-      "title": "Project 89 : Stock Price Prediction Using LSTM in Python | DL Project with Keras & TensorFlow",
+      "title": "Project 89: Stock Price Prediction Using LSTM in Python | DL Project with Keras & TensorFlow",
       "youtube_url": "https://www.youtube.com/embed/_CjhFrweZaI",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Flight_Price_Prediction",
-      "summary": "Hands-on project: Project 89 : Stock Price Prediction Using LSTM in Python | DL Project with Keras & TensorFlow. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/_CjhFrweZaI/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/_CjhFrweZaI/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Stock Price Prediction Using LSTM & TensorFlow",
+        "problem_statement": "Stock price forecasting with deep learning enables better investment timing and portfolio management.",
+        "objective": "Predict stock closing prices using multi-layer LSTM on historical OHLCV data.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "LSTM",
+          "Pandas",
+          "Yahoo Finance API"
+        ],
+        "methodology": "Historical stock data normalization, sliding window sequence creation, stacked LSTM architecture, test prediction visualization.",
+        "key_outcomes": [
+          "Multi-step ahead price prediction",
+          "LSTM time-series deep learning",
+          "Train/test prediction comparison",
+          "RMSE-evaluated performance"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=_CjhFrweZaI",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Finance / Deep Learning"
+      }
     },
     {
       "id": "mcg-3PtSO94",
       "title": "Project 90: Fake News Detection Using Deep Learning | CNN + LSTM + GloVe",
       "youtube_url": "https://www.youtube.com/embed/mcg-3PtSO94",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
-      "summary": "Hands-on project: Project 90: Fake News Detection Using Deep Learning | CNN + LSTM + GloVe. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/mcg-3PtSO94/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/mcg-3PtSO94/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Fake News Detection Using CNN + LSTM + GloVe",
+        "problem_statement": "Misinformation spreads rapidly; automated fake news detection is critical for information integrity.",
+        "objective": "Classify news articles as real or fake using a hybrid CNN-LSTM model with GloVe embeddings.",
+        "tech_stack": [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "CNN",
+          "LSTM",
+          "GloVe Embeddings"
+        ],
+        "methodology": "GloVe embedding layer for semantic word representations, parallel CNN for local features and LSTM for sequential dependencies, binary classification.",
+        "key_outcomes": [
+          "Hybrid CNN+LSTM fake news detector",
+          "GloVe pre-trained embeddings",
+          "High classification accuracy",
+          "Scalable news verification tool"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=mcg-3PtSO94",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Deep Learning / NLP"
+      }
     },
     {
       "id": "jjrHvD08cK4",
-      "title": "Project 91 : Build a TED Talk Recommender System in Python | Machine Learning Project Step-by-Step",
+      "title": "Project 91: Build a TED Talk Recommender System in Python | Machine Learning Project Step-by-Step",
       "youtube_url": "https://www.youtube.com/embed/jjrHvD08cK4",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Movie%20Recommender%20System%20Using%20Python",
-      "summary": "Hands-on project: Project 91 : Build a TED Talk Recommender System in Python | Machine Learning Project Step-by-Step. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/jjrHvD08cK4/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/jjrHvD08cK4/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "TED Talk Recommender System Using Python",
+        "problem_statement": "TED has 3000+ talks; finding relevant ones by topic requires intelligent content-based recommendation.",
+        "objective": "Build a content-based TED Talk recommendation engine using NLP and cosine similarity.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "NLTK",
+          "TF-IDF",
+          "Cosine Similarity",
+          "Streamlit"
+        ],
+        "methodology": "TED talk metadata and transcript processing, TF-IDF vectorization, cosine similarity ranking, Streamlit recommendation interface.",
+        "key_outcomes": [
+          "Topic-based TED talk recommendations",
+          "Content similarity ranking",
+          "Interactive query interface",
+          "Extensible to any talk database"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=jjrHvD08cK4",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Recommendation System / NLP"
+      }
     },
     {
       "id": "9mMoQ0h3HIE",
-      "title": "Project 92 : Disease Prediction System Using Machine Learning | SVM, Random Forest, Ensemble Voting",
+      "title": "Project 92: Disease Prediction System Using Machine Learning | SVM, Random Forest, Ensemble Voting",
       "youtube_url": "https://www.youtube.com/embed/9mMoQ0h3HIE",
       "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Kidney%20Disease%20Prediction%20Using%20ML",
-      "summary": "Hands-on project: Project 92 : Disease Prediction System Using Machine Learning | SVM, Random Forest, Ensemble Voting. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
-      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
-      "thumbnail": "https://img.youtube.com/vi/9mMoQ0h3HIE/maxresdefault.jpg"
+      "summary": "",
+      "thumbnail": "https://img.youtube.com/vi/9mMoQ0h3HIE/maxresdefault.jpg",
+      "presentation": {
+        "slide_title": "Disease Prediction System Using Ensemble ML",
+        "problem_statement": "Single ML models for disease prediction are unreliable; ensemble voting increases diagnostic confidence.",
+        "objective": "Build a generalized disease prediction system using SVM, Random Forest, and ensemble voting.",
+        "tech_stack": [
+          "Python",
+          "Scikit-learn",
+          "SVM",
+          "Random Forest",
+          "Voting Classifier",
+          "Streamlit"
+        ],
+        "methodology": "Multi-disease dataset preprocessing, three-classifier training, soft/hard voting ensemble, accuracy comparison and Streamlit deployment.",
+        "key_outcomes": [
+          "Ensemble voting disease predictor",
+          "3-model accuracy comparison",
+          "Generalized multi-disease support",
+          "Streamlit clinical interface"
+        ],
+        "demo_link": "https://www.youtube.com/watch?v=9mMoQ0h3HIE",
+        "playlist": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+        "category": "Healthcare / Ensemble Learning"
+      }
     }
   ]
 }

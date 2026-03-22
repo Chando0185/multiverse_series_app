@@ -21,8 +21,18 @@ export const PlaylistProvider = ({ children }) => {
 
   const filteredVideos = useMemo(() => {
     return playlistData.videos.filter(video => {
-      const matchesSearch = video.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                          video.summary.toLowerCase().includes(searchQuery.toLowerCase());
+      const p = video.presentation || {};
+      const searchTerms = [
+        video.title,
+        video.summary,
+        p.category,
+        p.problem_statement,
+        p.objective,
+        ...(p.tech_stack || [])
+      ].filter(Boolean).map(s => s.toLowerCase());
+
+      const matchesSearch = searchQuery === '' || 
+                          searchTerms.some(term => term.includes(searchQuery.toLowerCase()));
       
       const matchesFilter = filterType === 'all' ||
                            (filterType === 'completed' && completedVideos.includes(video.id)) ||
