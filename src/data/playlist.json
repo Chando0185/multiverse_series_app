@@ -1,0 +1,886 @@
+{
+  "videos": [
+    {
+      "id": "qgdN-CA_AzY",
+      "title": "\ufeffAnnouncement: Multiverse of 100+ Data Science Project Series",
+      "youtube_url": "https://www.youtube.com/embed/qgdN-CA_AzY",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series",
+      "summary": "Hands-on project: \ufeffAnnouncement: Multiverse of 100+ Data Science Project Series. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/qgdN-CA_AzY/maxresdefault.jpg"
+    },
+    {
+      "id": "AqCFRadp38I",
+      "title": "Project 01: Text Emotion Classification Using Python | KNOWLEDGE DOCTOR",
+      "youtube_url": "https://www.youtube.com/embed/AqCFRadp38I",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Text%20Emotions%20Classification",
+      "summary": "Hands-on project: Project 01: Text Emotion Classification Using Python | KNOWLEDGE DOCTOR. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/AqCFRadp38I/maxresdefault.jpg"
+    },
+    {
+      "id": "Nsw45WJNvqs",
+      "title": "Project 02 : Book Recommendations System Using Python",
+      "youtube_url": "https://www.youtube.com/embed/Nsw45WJNvqs",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Book%20Recommendations%20System",
+      "summary": "Hands-on project: Project 02 : Book Recommendations System Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/Nsw45WJNvqs/maxresdefault.jpg"
+    },
+    {
+      "id": "C3fr3UMgLDo",
+      "title": "Project 03: Online Payment Fraud Detection Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/C3fr3UMgLDo",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Online%20Payments%20Fraud%20Detection",
+      "summary": "Hands-on project: Project 03: Online Payment Fraud Detection Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/C3fr3UMgLDo/maxresdefault.jpg"
+    },
+    {
+      "id": "fVDOlz4gHDI",
+      "title": "Project 04: End to End Chatbot Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/fVDOlz4gHDI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
+      "summary": "Hands-on project: Project 04: End to End Chatbot Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/fVDOlz4gHDI/maxresdefault.jpg"
+    },
+    {
+      "id": "l68p7QTo2EM",
+      "title": "Project 05: TikTok Review Sentiment Analysis Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/l68p7QTo2EM",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Tiktok%20Reviews%20Sentimental%20Analysis",
+      "summary": "Hands-on project: Project 05: TikTok Review Sentiment Analysis Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/l68p7QTo2EM/maxresdefault.jpg"
+    },
+    {
+      "id": "MfmpRHmJKmQ",
+      "title": "Project 06: Heart Disease Prediction Using Python & Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/MfmpRHmJKmQ",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Heart%20Disease%20Prediction",
+      "summary": "Hands-on project: Project 06: Heart Disease Prediction Using Python & Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/MfmpRHmJKmQ/maxresdefault.jpg"
+    },
+    {
+      "id": "e-I_G9QhHTA",
+      "title": "Project 07: Hybrid Recommendation System Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/e-I_G9QhHTA",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Hybrid%20Recommendation%20System%20using%20Python",
+      "summary": "Hands-on project: Project 07: Hybrid Recommendation System Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/e-I_G9QhHTA/maxresdefault.jpg"
+    },
+    {
+      "id": "z7PPn6hfXIU",
+      "title": "Project 08: Generate Human Faces Using GAN's | Tensorflow | Keras | Python",
+      "youtube_url": "https://www.youtube.com/embed/z7PPn6hfXIU",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Generate%20Face%20Using%20GANs",
+      "summary": "Hands-on project: Project 08: Generate Human Faces Using GAN's | Tensorflow | Keras | Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/z7PPn6hfXIU/maxresdefault.jpg"
+    },
+    {
+      "id": "RhF15Fx9U14",
+      "title": "Project 09: Parkinson's Disease Detection Using Python",
+      "youtube_url": "https://www.youtube.com/embed/RhF15Fx9U14",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Parkinson's%20Disease%20Detection",
+      "summary": "Hands-on project: Project 09: Parkinson's Disease Detection Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/RhF15Fx9U14/maxresdefault.jpg"
+    },
+    {
+      "id": "1vtdmG3YKVk",
+      "title": "Advance Project 10: Diabetes Prediction Using Python | Machine Learning | KNOWLEDGE DOCTOR",
+      "youtube_url": "https://www.youtube.com/embed/1vtdmG3YKVk",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Diabetes%20Prediction%20Using%20ML",
+      "summary": "Hands-on project: Advance Project 10: Diabetes Prediction Using Python | Machine Learning | KNOWLEDGE DOCTOR. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/1vtdmG3YKVk/maxresdefault.jpg"
+    },
+    {
+      "id": "WpCoZtC9nnI",
+      "title": "Advance Project 11: Breast Cancer Classification Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/WpCoZtC9nnI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Breast%20Cancer%20Prediction%20Using%20ML",
+      "summary": "Hands-on project: Advance Project 11: Breast Cancer Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/WpCoZtC9nnI/maxresdefault.jpg"
+    },
+    {
+      "id": "GoY6xFlcg4o",
+      "title": "Advance Project 12: Liver Disease Classification Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/GoY6xFlcg4o",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Liver%20Disease%20Prediction%20Using%20ML",
+      "summary": "Hands-on project: Advance Project 12: Liver Disease Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/GoY6xFlcg4o/maxresdefault.jpg"
+    },
+    {
+      "id": "TVDQWE6NNw4",
+      "title": "Advance Project 13: Kidney Disease Classification Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/TVDQWE6NNw4",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Kidney%20Disease%20Prediction%20Using%20ML",
+      "summary": "Hands-on project: Advance Project 13: Kidney Disease Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/TVDQWE6NNw4/maxresdefault.jpg"
+    },
+    {
+      "id": "-zmBMxpNDqQ",
+      "title": "Advance DL Project 15: Brain Tumor Classification Using Deep Learning | Python | Tensorflow | Keras",
+      "youtube_url": "https://www.youtube.com/embed/-zmBMxpNDqQ",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
+      "summary": "Hands-on project: Advance DL Project 15: Brain Tumor Classification Using Deep Learning | Python | Tensorflow | Keras. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/-zmBMxpNDqQ/maxresdefault.jpg"
+    },
+    {
+      "id": "T0R4DUehvSc",
+      "title": "Advance Project 16: Multiple Disease Prediction Application Using Python",
+      "youtube_url": "https://www.youtube.com/embed/T0R4DUehvSc",
+      "github_repo": "https://github.com/Chando0185/Multiple_Disease_Prediction",
+      "summary": "Hands-on project: Advance Project 16: Multiple Disease Prediction Application Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/T0R4DUehvSc/maxresdefault.jpg"
+    },
+    {
+      "id": "1SQIrxhMuUs",
+      "title": "Advance DL Project 17: PNEUMONIA Detection Using Deep Learning | KNOWLEDGE DOCTOR | Mishu",
+      "youtube_url": "https://www.youtube.com/embed/1SQIrxhMuUs",
+      "github_repo": "https://github.com/Chando0185/Chest_x_ray_Detection",
+      "summary": "Hands-on project: Advance DL Project 17: PNEUMONIA Detection Using Deep Learning | KNOWLEDGE DOCTOR | Mishu. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/1SQIrxhMuUs/maxresdefault.jpg"
+    },
+    {
+      "id": "URsf6uDHqM0",
+      "title": "Project 18: NETFLIX Interactive Dashboard Using PowerBI",
+      "youtube_url": "https://www.youtube.com/embed/URsf6uDHqM0",
+      "github_repo": "https://github.com/Chando0185/NETFLIX_Interactive_Dashboard",
+      "summary": "Hands-on project: Project 18: NETFLIX Interactive Dashboard Using PowerBI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/URsf6uDHqM0/maxresdefault.jpg"
+    },
+    {
+      "id": "EwCpPZIJz5w",
+      "title": "Project 19: Gender Classification By Names Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/EwCpPZIJz5w",
+      "github_repo": "https://github.com/Chando0185/Gender_Classification_By_Names",
+      "summary": "Hands-on project: Project 19: Gender Classification By Names Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/EwCpPZIJz5w/maxresdefault.jpg"
+    },
+    {
+      "id": "T7_GR8l-N5A",
+      "title": "Project 20 : Crop Recommendation Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/T7_GR8l-N5A",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Hybrid%20Recommendation%20System%20using%20Python",
+      "summary": "Hands-on project: Project 20 : Crop Recommendation Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/T7_GR8l-N5A/maxresdefault.jpg"
+    },
+    {
+      "id": "6k7mqf3m8uw",
+      "title": "Project 21: Emotion Classification Using LSTM & Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/6k7mqf3m8uw",
+      "github_repo": "https://github.com/Chando0185/Emotion_Classification",
+      "summary": "Hands-on project: Project 21: Emotion Classification Using LSTM & Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/6k7mqf3m8uw/maxresdefault.jpg"
+    },
+    {
+      "id": "1oC1omuFLrI",
+      "title": "Project 22 : Credit Card Fraud Detection Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/1oC1omuFLrI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Online%20Payments%20Fraud%20Detection",
+      "summary": "Hands-on project: Project 22 : Credit Card Fraud Detection Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/1oC1omuFLrI/maxresdefault.jpg"
+    },
+    {
+      "id": "LEnjAR6AwOo",
+      "title": "Project 23: Crop Yield Prediction Using Machine Learning | KNOWLEDGE DOCTOR",
+      "youtube_url": "https://www.youtube.com/embed/LEnjAR6AwOo",
+      "github_repo": "https://github.com/Chando0185/Crop_Yield_Prediction",
+      "summary": "Hands-on project: Project 23: Crop Yield Prediction Using Machine Learning | KNOWLEDGE DOCTOR. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/LEnjAR6AwOo/maxresdefault.jpg"
+    },
+    {
+      "id": "10ppTCNwaIc",
+      "title": "Project 24 : Email Spam Message Classification Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/10ppTCNwaIc",
+      "github_repo": "https://github.com/Chando0185/Email_Spam_Message_Classification",
+      "summary": "Hands-on project: Project 24 : Email Spam Message Classification Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/10ppTCNwaIc/maxresdefault.jpg"
+    },
+    {
+      "id": "C5wRAlLuuY0",
+      "title": "Project 25: IMDB Movie Review Sentiment Analysis Using Deep Learning",
+      "youtube_url": "https://www.youtube.com/embed/C5wRAlLuuY0",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Movie%20Recommender%20System%20Using%20Python",
+      "summary": "Hands-on project: Project 25: IMDB Movie Review Sentiment Analysis Using Deep Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/C5wRAlLuuY0/maxresdefault.jpg"
+    },
+    {
+      "id": "iX5KxPXgXQw",
+      "title": "Project 26: Face Mask Classification Using Deep Learning",
+      "youtube_url": "https://www.youtube.com/embed/iX5KxPXgXQw",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Face%20Mask%20Classification",
+      "summary": "Hands-on project: Project 26: Face Mask Classification Using Deep Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/iX5KxPXgXQw/maxresdefault.jpg"
+    },
+    {
+      "id": "2oQUSo3pzys",
+      "title": "Project 27: Brain Tumor Detection Using YOLOv10 | Train Yolov10 Object Detection l Custom Dataset |",
+      "youtube_url": "https://www.youtube.com/embed/2oQUSo3pzys",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
+      "summary": "Hands-on project: Project 27: Brain Tumor Detection Using YOLOv10 | Train Yolov10 Object Detection l Custom Dataset |. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/2oQUSo3pzys/maxresdefault.jpg"
+    },
+    {
+      "id": "2C_bUATI6EU",
+      "title": "Project 28: Cricket Score Predictor Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/2C_bUATI6EU",
+      "github_repo": "https://github.com/Chando0185/Cricket_Score_Predictor",
+      "summary": "Hands-on project: Project 28: Cricket Score Predictor Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/2C_bUATI6EU/maxresdefault.jpg"
+    },
+    {
+      "id": "vuempK2XYhw",
+      "title": "Project 29: Blood Cell Detect and Count Using YOLOv10 | YOLOv10 Object Detection l Custom Dataset",
+      "youtube_url": "https://www.youtube.com/embed/vuempK2XYhw",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
+      "summary": "Hands-on project: Project 29: Blood Cell Detect and Count Using YOLOv10 | YOLOv10 Object Detection l Custom Dataset. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/vuempK2XYhw/maxresdefault.jpg"
+    },
+    {
+      "id": "YPIABCflsBs",
+      "title": "Project 30: Indian Coin Detection & Count Using Yolov10 | YOLOv10 Object Detection l Custom Dataset",
+      "youtube_url": "https://www.youtube.com/embed/YPIABCflsBs",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
+      "summary": "Hands-on project: Project 30: Indian Coin Detection & Count Using Yolov10 | YOLOv10 Object Detection l Custom Dataset. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/YPIABCflsBs/maxresdefault.jpg"
+    },
+    {
+      "id": "AOlC-45DE-0",
+      "title": "Project 31: Big Mart Sale Prediction Using Machine Learning | KNOWLEDGE DOCTOR | Mishu",
+      "youtube_url": "https://www.youtube.com/embed/AOlC-45DE-0",
+      "github_repo": "https://github.com/Chando0185/Big_Mart_Sale_Prediction",
+      "summary": "Hands-on project: Project 31: Big Mart Sale Prediction Using Machine Learning | KNOWLEDGE DOCTOR | Mishu. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/AOlC-45DE-0/maxresdefault.jpg"
+    },
+    {
+      "id": "XONkVF_0LFU",
+      "title": "Advance Project 32 : Powerful JARVIS Using Natural Language Processing & Python",
+      "youtube_url": "https://www.youtube.com/embed/XONkVF_0LFU",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Jarvis%20Python%202.0",
+      "summary": "Hands-on project: Advance Project 32 : Powerful JARVIS Using Natural Language Processing & Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/XONkVF_0LFU/maxresdefault.jpg"
+    },
+    {
+      "id": "1V1m-f2ke_4",
+      "title": "Project 33: Movie Recommendation System Using Collaborative Filtering",
+      "youtube_url": "https://www.youtube.com/embed/1V1m-f2ke_4",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Hybrid%20Recommendation%20System%20using%20Python",
+      "summary": "Hands-on project: Project 33: Movie Recommendation System Using Collaborative Filtering. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/1V1m-f2ke_4/maxresdefault.jpg"
+    },
+    {
+      "id": "NXXvrlTK6CY",
+      "title": "Project 34: Medicine Recommender System Using Python",
+      "youtube_url": "https://www.youtube.com/embed/NXXvrlTK6CY",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Movie%20Recommender%20System%20Using%20Python",
+      "summary": "Hands-on project: Project 34: Medicine Recommender System Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/NXXvrlTK6CY/maxresdefault.jpg"
+    },
+    {
+      "id": "KzSF4eAl_bs",
+      "title": "Project 35 : Product Search Engine Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/KzSF4eAl_bs",
+      "github_repo": "https://github.com/Chando0185/Product_Search_Engine",
+      "summary": "Hands-on project: Project 35 : Product Search Engine Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/KzSF4eAl_bs/maxresdefault.jpg"
+    },
+    {
+      "id": "JKlX_o0iDSA",
+      "title": "Project 36 : Resume Categorization Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/JKlX_o0iDSA",
+      "github_repo": "https://github.com/Chando0185/Resume_Categorization",
+      "summary": "Hands-on project: Project 36 : Resume Categorization Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/JKlX_o0iDSA/maxresdefault.jpg"
+    },
+    {
+      "id": "sGf46BS7k7g",
+      "title": "Project 37 : Potato Disease Classification Using Convolutional Neural Network",
+      "youtube_url": "https://www.youtube.com/embed/sGf46BS7k7g",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Potato%20Disease%20Classification",
+      "summary": "Hands-on project: Project 37 : Potato Disease Classification Using Convolutional Neural Network. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/sGf46BS7k7g/maxresdefault.jpg"
+    },
+    {
+      "id": "2qvR6wrgpuo",
+      "title": "Project 38: Cyber Bullying Detection Using Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/2qvR6wrgpuo",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
+      "summary": "Hands-on project: Project 38: Cyber Bullying Detection Using Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/2qvR6wrgpuo/maxresdefault.jpg"
+    },
+    {
+      "id": "BA3JmwdX5ks",
+      "title": "Project 39 : UR - Cristiano CR7 Exploratory Data Analysis Using Python",
+      "youtube_url": "https://www.youtube.com/embed/BA3JmwdX5ks",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Data%20Analysis%20Agent",
+      "summary": "Hands-on project: Project 39 : UR - Cristiano CR7 Exploratory Data Analysis Using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/BA3JmwdX5ks/maxresdefault.jpg"
+    },
+    {
+      "id": "VZXdkOo3xNI",
+      "title": "Project 40 : Car Parking Detection & Space Counter Using Deep Learning | Flask | OpenCV",
+      "youtube_url": "https://www.youtube.com/embed/VZXdkOo3xNI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Parking_Space_Detection",
+      "summary": "Hands-on project: Project 40 : Car Parking Detection & Space Counter Using Deep Learning | Flask | OpenCV. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/VZXdkOo3xNI/maxresdefault.jpg"
+    },
+    {
+      "id": "8U0f0u6y5GA",
+      "title": "Project 41: Credit Card Default Prediction Using Python | Hindi Tutorial | Multiverse Series",
+      "youtube_url": "https://www.youtube.com/embed/8U0f0u6y5GA",
+      "github_repo": "https://github.com/Chando0185/Credit_Card_Default_Prediction",
+      "summary": "Hands-on project: Project 41: Credit Card Default Prediction Using Python | Hindi Tutorial | Multiverse Series. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/8U0f0u6y5GA/maxresdefault.jpg"
+    },
+    {
+      "id": "Kf33NwE2jT0",
+      "title": "Project 42: Flight Price Prediction Using Python & React JS | Machine Learning | Tailwind CSS, Flask",
+      "youtube_url": "https://www.youtube.com/embed/Kf33NwE2jT0",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Flight_Price_Prediction",
+      "summary": "Hands-on project: Project 42: Flight Price Prediction Using Python & React JS | Machine Learning | Tailwind CSS, Flask. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/Kf33NwE2jT0/maxresdefault.jpg"
+    },
+    {
+      "id": "OY2UOiLhdgI",
+      "title": "Project 43: Loan Approval Prediction Using Python & FastAPI | Multiverse Series | Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/OY2UOiLhdgI",
+      "github_repo": "https://github.com/Chando0185/Loan_Approval_Prediction",
+      "summary": "Hands-on project: Project 43: Loan Approval Prediction Using Python & FastAPI | Multiverse Series | Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/OY2UOiLhdgI/maxresdefault.jpg"
+    },
+    {
+      "id": "sKmVkfGIEIA",
+      "title": "50 LPA Machine Learning Projects Idea For Your Resume",
+      "youtube_url": "https://www.youtube.com/embed/sKmVkfGIEIA",
+      "github_repo": "https://github.com/Chando0185/50_LPA_Machine_Learning_Projects_Idea_For_Your_Resume",
+      "summary": "Hands-on project: 50 LPA Machine Learning Projects Idea For Your Resume. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/sKmVkfGIEIA/maxresdefault.jpg"
+    },
+    {
+      "id": "7dnBxHbVMV8",
+      "title": "Project 44: Stock Trend Prediction Using Python & Machine Learning | Flask | LSTM",
+      "youtube_url": "https://www.youtube.com/embed/7dnBxHbVMV8",
+      "github_repo": "https://github.com/Chando0185/Stock_Trend_Prediction",
+      "summary": "Hands-on project: Project 44: Stock Trend Prediction Using Python & Machine Learning | Flask | LSTM. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/7dnBxHbVMV8/maxresdefault.jpg"
+    },
+    {
+      "id": "TsnN5ucGfBA",
+      "title": "Advance Project 45 : Brain Stroke Prediction Using Machine Learning | Flask | Python",
+      "youtube_url": "https://www.youtube.com/embed/TsnN5ucGfBA",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
+      "summary": "Hands-on project: Advance Project 45 : Brain Stroke Prediction Using Machine Learning | Flask | Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/TsnN5ucGfBA/maxresdefault.jpg"
+    },
+    {
+      "id": "4EIct9dD9Ko",
+      "title": "Project 46 : Cryptocurrency (Bitcoin) Price Prediction Using Python & Deep Learning | LSTM | Flask",
+      "youtube_url": "https://www.youtube.com/embed/4EIct9dD9Ko",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Flight_Price_Prediction",
+      "summary": "Hands-on project: Project 46 : Cryptocurrency (Bitcoin) Price Prediction Using Python & Deep Learning | LSTM | Flask. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/4EIct9dD9Ko/maxresdefault.jpg"
+    },
+    {
+      "id": "YEV17JLYf5I",
+      "title": "Project 47 : Rainfall Prediction Using Python & MLFlow | Flask | Machine Learning",
+      "youtube_url": "https://www.youtube.com/embed/YEV17JLYf5I",
+      "github_repo": "https://github.com/Chando0185/Rainfall_Prediction",
+      "summary": "Hands-on project: Project 47 : Rainfall Prediction Using Python & MLFlow | Flask | Machine Learning. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/YEV17JLYf5I/maxresdefault.jpg"
+    },
+    {
+      "id": "tTBNNoGaQnI",
+      "title": "Project 48 : Customer Churn Prediction Using Python & Machine Learning | Flask | FastAPI",
+      "youtube_url": "https://www.youtube.com/embed/tTBNNoGaQnI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Customer%20Segmentation",
+      "summary": "Hands-on project: Project 48 : Customer Churn Prediction Using Python & Machine Learning | Flask | FastAPI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/tTBNNoGaQnI/maxresdefault.jpg"
+    },
+    {
+      "id": "uwj_2Dv8w5A",
+      "title": "Project 49 : Brain Tumor Classification with Convolutional Neural Network and Grad-CAM Visualization",
+      "youtube_url": "https://www.youtube.com/embed/uwj_2Dv8w5A",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Brain%20Tumor%20Classification%20Using%20EfficientNet%20&%20GradCAM",
+      "summary": "Hands-on project: Project 49 : Brain Tumor Classification with Convolutional Neural Network and Grad-CAM Visualization. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/uwj_2Dv8w5A/maxresdefault.jpg"
+    },
+    {
+      "id": "8r2McTHzz_A",
+      "title": "Project 50: End to End Generative AI Project | Job Analyzer with Interview Preparation Questions",
+      "youtube_url": "https://www.youtube.com/embed/8r2McTHzz_A",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
+      "summary": "Hands-on project: Project 50: End to End Generative AI Project | Job Analyzer with Interview Preparation Questions. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/8r2McTHzz_A/maxresdefault.jpg"
+    },
+    {
+      "id": "iu1KDwcozME",
+      "title": "Project 52: Build a Travel Planner with Multi-AI Agents and LangGraph",
+      "youtube_url": "https://www.youtube.com/embed/iu1KDwcozME",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Travel%20Planner",
+      "summary": "Hands-on project: Project 52: Build a Travel Planner with Multi-AI Agents and LangGraph. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/iu1KDwcozME/maxresdefault.jpg"
+    },
+    {
+      "id": "do3WP-7BoFA",
+      "title": "Project 53: Building an Intelligent Customer Support Agent with LangGraph",
+      "youtube_url": "https://www.youtube.com/embed/do3WP-7BoFA",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Customer%20Support%20Agent",
+      "summary": "Hands-on project: Project 53: Building an Intelligent Customer Support Agent with LangGraph. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/do3WP-7BoFA/maxresdefault.jpg"
+    },
+    {
+      "id": "x24RvOM5zEc",
+      "title": "Project 54: Building an AI Music Compositor with LangGraph & GEN-AI",
+      "youtube_url": "https://www.youtube.com/embed/x24RvOM5zEc",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Music%20Compositor",
+      "summary": "Hands-on project: Project 54: Building an AI Music Compositor with LangGraph & GEN-AI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/x24RvOM5zEc/maxresdefault.jpg"
+    },
+    {
+      "id": "LVtg2u83-0o",
+      "title": "Master Prompt Engineering with LangChain & Python: A Complete Guide",
+      "youtube_url": "https://www.youtube.com/embed/LVtg2u83-0o",
+      "github_repo": "https://github.com/Chando0185/Master_Prompt_Engineering_with_LangChain_Python_A_Complete_Guide",
+      "summary": "Hands-on project: Master Prompt Engineering with LangChain & Python: A Complete Guide. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/LVtg2u83-0o/maxresdefault.jpg"
+    },
+    {
+      "id": "8INn13l6RsI",
+      "title": "Project 55: Build a Powerful Telegram Personal Assistant with n8n Today.",
+      "youtube_url": "https://www.youtube.com/embed/8INn13l6RsI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Code%20Assistant",
+      "summary": "Hands-on project: Project 55: Build a Powerful Telegram Personal Assistant with n8n Today.. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/8INn13l6RsI/maxresdefault.jpg"
+    },
+    {
+      "id": "_1hi2dvapzY",
+      "title": "Project 56: Build a RAG System with DeepSeek R1 | Step by Step Guide | Lnagchain",
+      "youtube_url": "https://www.youtube.com/embed/_1hi2dvapzY",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Youtube%20RAG",
+      "summary": "Hands-on project: Project 56: Build a RAG System with DeepSeek R1 | Step by Step Guide | Lnagchain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/_1hi2dvapzY/maxresdefault.jpg"
+    },
+    {
+      "id": "R0LJqUKPrMA",
+      "title": "Project 57 : Logic Puzzle Solver Using OCR & Deepseek R1",
+      "youtube_url": "https://www.youtube.com/embed/R0LJqUKPrMA",
+      "github_repo": "https://github.com/Chando0185/Logic_Puzzle_Solver",
+      "summary": "Hands-on project: Project 57 : Logic Puzzle Solver Using OCR & Deepseek R1. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/R0LJqUKPrMA/maxresdefault.jpg"
+    },
+    {
+      "id": "sJ9kSzMbMRY",
+      "title": "Project 58: MERN Stack GEN-AI Project with Deepseek R1 & Groq  | Full-Stack AI-Powered Web App",
+      "youtube_url": "https://www.youtube.com/embed/sJ9kSzMbMRY",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/GEN-AI%20Project",
+      "summary": "Hands-on project: Project 58: MERN Stack GEN-AI Project with Deepseek R1 & Groq  | Full-Stack AI-Powered Web App. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/sJ9kSzMbMRY/maxresdefault.jpg"
+    },
+    {
+      "id": "xpHXhkkXdXE",
+      "title": "Project 59 : Mall Customer Segmentation using K-Means Clustering | Machine Learning Project",
+      "youtube_url": "https://www.youtube.com/embed/xpHXhkkXdXE",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Customer%20Segmentation",
+      "summary": "Hands-on project: Project 59 : Mall Customer Segmentation using K-Means Clustering | Machine Learning Project. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/xpHXhkkXdXE/maxresdefault.jpg"
+    },
+    {
+      "id": "uDITS7qCxBg",
+      "title": "Project 60 : AI-Powered Medical Chatbot With Multimodel LLM Capabilities |Vision + Text Model | GROQ",
+      "youtube_url": "https://www.youtube.com/embed/uDITS7qCxBg",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Medical%20Imaging%20Diagnosis%20Agent",
+      "summary": "Hands-on project: Project 60 : AI-Powered Medical Chatbot With Multimodel LLM Capabilities |Vision + Text Model | GROQ. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/uDITS7qCxBg/maxresdefault.jpg"
+    },
+    {
+      "id": "g_HhjKQXbcQ",
+      "title": "Project : 61  AI Answers Any YouTube Video Question!  (Instant Q&A from Transcripts)",
+      "youtube_url": "https://www.youtube.com/embed/g_HhjKQXbcQ",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Youtube%20RAG",
+      "summary": "Hands-on project: Project : 61  AI Answers Any YouTube Video Question!  (Instant Q&A from Transcripts). Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/g_HhjKQXbcQ/maxresdefault.jpg"
+    },
+    {
+      "id": "gD_P5EL5Etc",
+      "title": "Project 62 : ANIME Movie Recommender System Using Langchain & LLM's",
+      "youtube_url": "https://www.youtube.com/embed/gD_P5EL5Etc",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Anime%20Movie%20recommender%20system",
+      "summary": "Hands-on project: Project 62 : ANIME Movie Recommender System Using Langchain & LLM's. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/gD_P5EL5Etc/maxresdefault.jpg"
+    },
+    {
+      "id": "5XmEdvhmuaA",
+      "title": "Project 63 : Medical Insurance Charges Predictor Using FastAPI & Machine Learning  | Full Tutorial",
+      "youtube_url": "https://www.youtube.com/embed/5XmEdvhmuaA",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Medical%20Insurance%20Prediction",
+      "summary": "Hands-on project: Project 63 : Medical Insurance Charges Predictor Using FastAPI & Machine Learning  | Full Tutorial. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/5XmEdvhmuaA/maxresdefault.jpg"
+    },
+    {
+      "id": "Ywy_GuENtQQ",
+      "title": "Project 64 :  Calories Burnt Prediction Using FastAPI & Machine Learning | Full Deployment Guide",
+      "youtube_url": "https://www.youtube.com/embed/Ywy_GuENtQQ",
+      "github_repo": "https://github.com/Chando0185/Calories_Burnt_Prediction",
+      "summary": "Hands-on project: Project 64 :  Calories Burnt Prediction Using FastAPI & Machine Learning | Full Deployment Guide. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/Ywy_GuENtQQ/maxresdefault.jpg"
+    },
+    {
+      "id": "HvMokkugzVM",
+      "title": "Project 65 : Autism Spectrum Disorder Prediction Using Machine Learning | AI in Healthcare",
+      "youtube_url": "https://www.youtube.com/embed/HvMokkugzVM",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Autism%20Prediction",
+      "summary": "Hands-on project: Project 65 : Autism Spectrum Disorder Prediction Using Machine Learning | AI in Healthcare. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/HvMokkugzVM/maxresdefault.jpg"
+    },
+    {
+      "id": "ELFwr69odmQ",
+      "title": "Project 67 : Groq Whisper Transcriber Application | GEN-AI Project",
+      "youtube_url": "https://www.youtube.com/embed/ELFwr69odmQ",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Groq%20Whisper%20Transcriber",
+      "summary": "Hands-on project: Project 67 : Groq Whisper Transcriber Application | GEN-AI Project. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/ELFwr69odmQ/maxresdefault.jpg"
+    },
+    {
+      "id": "MvfQq7E8X4Q",
+      "title": "Project 68: MediScan AI | Smart Medical Report Analyzer | GenAI Project using Python",
+      "youtube_url": "https://www.youtube.com/embed/MvfQq7E8X4Q",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Medical_Report_Analyzer",
+      "summary": "Hands-on project: Project 68: MediScan AI | Smart Medical Report Analyzer | GenAI Project using Python. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/MvfQq7E8X4Q/maxresdefault.jpg"
+    },
+    {
+      "id": "PsXcY99QMsI",
+      "title": "Project 69: Football Player Face Recognition using LLaMA 4 & Groq API | AI Sports Vision Project!",
+      "youtube_url": "https://www.youtube.com/embed/PsXcY99QMsI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/LLMA%204%20Football%20Player%20Detection",
+      "summary": "Hands-on project: Project 69: Football Player Face Recognition using LLaMA 4 & Groq API | AI Sports Vision Project!. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/PsXcY99QMsI/maxresdefault.jpg"
+    },
+    {
+      "id": "UpCR_M8qzo8",
+      "title": "Project 70: NutriNavigator : Personalized Diet, Restaurant & Workout Recommendations Using AI",
+      "youtube_url": "https://www.youtube.com/embed/UpCR_M8qzo8",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Book%20Recommendations%20System",
+      "summary": "Hands-on project: Project 70: NutriNavigator : Personalized Diet, Restaurant & Workout Recommendations Using AI. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/UpCR_M8qzo8/maxresdefault.jpg"
+    },
+    {
+      "id": "VssCrZ8fjJY",
+      "title": "Project 71 : Auto MCQ Generator from Text & PDF using Groq's LLM & LangChain",
+      "youtube_url": "https://www.youtube.com/embed/VssCrZ8fjJY",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/MCQ%20Generator",
+      "summary": "Hands-on project: Project 71 : Auto MCQ Generator from Text & PDF using Groq's LLM & LangChain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/VssCrZ8fjJY/maxresdefault.jpg"
+    },
+    {
+      "id": "C6ysLoUU9Sk",
+      "title": "Project 72 : Carotid Artery Segmentation Using U-NET | Deep Learning in Medical Imaging",
+      "youtube_url": "https://www.youtube.com/embed/C6ysLoUU9Sk",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Carotid%20Segmentation",
+      "summary": "Hands-on project: Project 72 : Carotid Artery Segmentation Using U-NET | Deep Learning in Medical Imaging. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/C6ysLoUU9Sk/maxresdefault.jpg"
+    },
+    {
+      "id": "3Au99Qmn4_c",
+      "title": "Project 73 : Image Compression using Principle Component Analysis",
+      "youtube_url": "https://www.youtube.com/embed/3Au99Qmn4_c",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/PCA_Image_Compression",
+      "summary": "Hands-on project: Project 73 : Image Compression using Principle Component Analysis. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/3Au99Qmn4_c/maxresdefault.jpg"
+    },
+    {
+      "id": "QqEdSk98Wqs",
+      "title": "Project 74 : DDoS Attack Classification using Machine Learning | Step-by-Step Tutorial",
+      "youtube_url": "https://www.youtube.com/embed/QqEdSk98Wqs",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/DDos%20Attack",
+      "summary": "Hands-on project: Project 74 : DDoS Attack Classification using Machine Learning | Step-by-Step Tutorial. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/QqEdSk98Wqs/maxresdefault.jpg"
+    },
+    {
+      "id": "yx7I7RErvsQ",
+      "title": "Smart Environment Scanner Ideas for Blind People Using Raspberry Pi + Python + IoT",
+      "youtube_url": "https://www.youtube.com/embed/yx7I7RErvsQ",
+      "github_repo": "https://github.com/Chando0185/Smart_Environment_Scanner_Ideas_for_Blind_People",
+      "summary": "Hands-on project: Smart Environment Scanner Ideas for Blind People Using Raspberry Pi + Python + IoT. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/yx7I7RErvsQ/maxresdefault.jpg"
+    },
+    {
+      "id": "WsUIOt-JO8A",
+      "title": "Project 75: Amazon Finance RAG System Using Python & Langchain",
+      "youtube_url": "https://www.youtube.com/embed/WsUIOt-JO8A",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Finance%20RAG",
+      "summary": "Hands-on project: Project 75: Amazon Finance RAG System Using Python & Langchain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/WsUIOt-JO8A/maxresdefault.jpg"
+    },
+    {
+      "id": "shU6Qw9G_5Q",
+      "title": "Project 76: Pharmaceutical Query RAG System Using Python & Langchain",
+      "youtube_url": "https://www.youtube.com/embed/shU6Qw9G_5Q",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Youtube%20RAG",
+      "summary": "Hands-on project: Project 76: Pharmaceutical Query RAG System Using Python & Langchain. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/shU6Qw9G_5Q/maxresdefault.jpg"
+    },
+    {
+      "id": "PFr-FI_akV4",
+      "title": "Project 77: AI-powered Agriculture Chatbot Using Python & Flask",
+      "youtube_url": "https://www.youtube.com/embed/PFr-FI_akV4",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Agriculture%20ChatBot",
+      "summary": "Hands-on project: Project 77: AI-powered Agriculture Chatbot Using Python & Flask. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/PFr-FI_akV4/maxresdefault.jpg"
+    },
+    {
+      "id": "5hLAnU3y4U8",
+      "title": "Project 78 : Build an AI Data Analyst Chatbot with Python | Automate Data Insights in Minutes!",
+      "youtube_url": "https://www.youtube.com/embed/5hLAnU3y4U8",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
+      "summary": "Hands-on project: Project 78 : Build an AI Data Analyst Chatbot with Python | Automate Data Insights in Minutes!. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/5hLAnU3y4U8/maxresdefault.jpg"
+    },
+    {
+      "id": "EQAcuUXuY80",
+      "title": "Project 79: Next-Gen AI Code Assistant | Groq x Python Full Project",
+      "youtube_url": "https://www.youtube.com/embed/EQAcuUXuY80",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Code%20Assistant",
+      "summary": "Hands-on project: Project 79: Next-Gen AI Code Assistant | Groq x Python Full Project. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/EQAcuUXuY80/maxresdefault.jpg"
+    },
+    {
+      "id": "NCAJdvq2ySs",
+      "title": "Project 80: Build an AI Amazon E-commerce Chatbot with Redis, LangChain & Groq (Step-by-Step)",
+      "youtube_url": "https://www.youtube.com/embed/NCAJdvq2ySs",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20E-Commerce%20Chatbot",
+      "summary": "Hands-on project: Project 80: Build an AI Amazon E-commerce Chatbot with Redis, LangChain & Groq (Step-by-Step). Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/NCAJdvq2ySs/maxresdefault.jpg"
+    },
+    {
+      "id": "UXsyyDsWWSs",
+      "title": "Project 81 : Build an AI Learning Assistant with Flask & Groq API | Async Python + Markdown to HTML",
+      "youtube_url": "https://www.youtube.com/embed/UXsyyDsWWSs",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Chatbot%20using%20Python",
+      "summary": "Hands-on project: Project 81 : Build an AI Learning Assistant with Flask & Groq API | Async Python + Markdown to HTML. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/UXsyyDsWWSs/maxresdefault.jpg"
+    },
+    {
+      "id": "M14U2SJX3_c",
+      "title": "Project 82 :  AI-Powered Medical Imaging Diagnosis Agent | Faster & Smarter Healthcare",
+      "youtube_url": "https://www.youtube.com/embed/M14U2SJX3_c",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Medical%20Imaging%20Diagnosis%20Agent",
+      "summary": "Hands-on project: Project 82 :  AI-Powered Medical Imaging Diagnosis Agent | Faster & Smarter Healthcare. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/M14U2SJX3_c/maxresdefault.jpg"
+    },
+    {
+      "id": "tAp9zlDPFds",
+      "title": "Project 83 :  AI Breakup Recovery Chatbot | Flask + Groq + Agno| Therapist,Closure & Planner Agents",
+      "youtube_url": "https://www.youtube.com/embed/tAp9zlDPFds",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Breakup%20Recovery%20Squad%20Agent",
+      "summary": "Hands-on project: Project 83 :  AI Breakup Recovery Chatbot | Flask + Groq + Agno| Therapist,Closure & Planner Agents. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/tAp9zlDPFds/maxresdefault.jpg"
+    },
+    {
+      "id": "5kptJs9g7sM",
+      "title": "Project 84 : Build an AI Research Assistant with Python + Groq API (Step-by-Step Tutorial)",
+      "youtube_url": "https://www.youtube.com/embed/5kptJs9g7sM",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Code%20Assistant",
+      "summary": "Hands-on project: Project 84 : Build an AI Research Assistant with Python + Groq API (Step-by-Step Tutorial). Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/5kptJs9g7sM/maxresdefault.jpg"
+    },
+    {
+      "id": "3zgTukQndZU",
+      "title": "Project 85: Building a Multi-Agent AI Orchestrator with LangGraph, Flask | J.A.R.V.I.S Assistant.",
+      "youtube_url": "https://www.youtube.com/embed/3zgTukQndZU",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Teacher%20Agent",
+      "summary": "Hands-on project: Project 85: Building a Multi-Agent AI Orchestrator with LangGraph, Flask | J.A.R.V.I.S Assistant.. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/3zgTukQndZU/maxresdefault.jpg"
+    },
+    {
+      "id": "BDijAxBcoKE",
+      "title": "Ultimate AI Engineer Roadmap for 2025 \u00fb From Coding to AI Agent",
+      "youtube_url": "https://www.youtube.com/embed/BDijAxBcoKE",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/AI%20Teacher%20Agent",
+      "summary": "Hands-on project: Ultimate AI Engineer Roadmap for 2025 \u00fb From Coding to AI Agent. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/BDijAxBcoKE/maxresdefault.jpg"
+    },
+    {
+      "id": "Su7z6sR66Pw",
+      "title": "Hands-Free Servo Control l  AI + Arduino | Control Hardware with Computer Vision",
+      "youtube_url": "https://www.youtube.com/embed/Su7z6sR66Pw",
+      "github_repo": "https://github.com/Chando0185/Hands_Free_Servo_Control_l_AI_Arduino",
+      "summary": "Hands-on project: Hands-Free Servo Control l  AI + Arduino | Control Hardware with Computer Vision. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/Su7z6sR66Pw/maxresdefault.jpg"
+    },
+    {
+      "id": "9ZuZjs9ITJ8",
+      "title": "Project 86: Password Strength Classification with ML | Complete Guide + Code",
+      "youtube_url": "https://www.youtube.com/embed/9ZuZjs9ITJ8",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Checking%20Password%20Strength",
+      "summary": "Hands-on project: Project 86: Password Strength Classification with ML | Complete Guide + Code. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/9ZuZjs9ITJ8/maxresdefault.jpg"
+    },
+    {
+      "id": "qaa9UhyII1w",
+      "title": "Project 87: Build an Image Scraper Web App Using Flask, MongoDB | Python Web Scraping Tutorial",
+      "youtube_url": "https://www.youtube.com/embed/qaa9UhyII1w",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/End%20to%20End%20Image%20Scraping",
+      "summary": "Hands-on project: Project 87: Build an Image Scraper Web App Using Flask, MongoDB | Python Web Scraping Tutorial. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/qaa9UhyII1w/maxresdefault.jpg"
+    },
+    {
+      "id": "_OCCNXKsIY0",
+      "title": "100+ AI, ML, Data Science & GenAI Projects That Can Get You Hired!",
+      "youtube_url": "https://www.youtube.com/embed/_OCCNXKsIY0",
+      "github_repo": "https://github.com/Chando0185/100_AI_ML_Data_Science_GenAI_Projects_That_Can_Get_You_Hired",
+      "summary": "Hands-on project: 100+ AI, ML, Data Science & GenAI Projects That Can Get You Hired!. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/_OCCNXKsIY0/maxresdefault.jpg"
+    },
+    {
+      "id": "a61JklH7an4",
+      "title": "Foodie \u00fb Swiggy Like Online Food Ordering App (React + Firebase) | (NO CODING) | Antrigravity",
+      "youtube_url": "https://www.youtube.com/embed/a61JklH7an4",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Language_Translation_App",
+      "summary": "Hands-on project: Foodie \u00fb Swiggy Like Online Food Ordering App (React + Firebase) | (NO CODING) | Antrigravity. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/a61JklH7an4/maxresdefault.jpg"
+    },
+    {
+      "id": "VN9uQPNJ5XA",
+      "title": "Build Flipkart-Style eCommerce Website WITHOUT Coding | Antigravity + Firebase",
+      "youtube_url": "https://www.youtube.com/embed/VN9uQPNJ5XA",
+      "github_repo": "https://github.com/Chando0185/Build_Flipkart_Style_eCommerce_Website_WITHOUT_Coding",
+      "summary": "Hands-on project: Build Flipkart-Style eCommerce Website WITHOUT Coding | Antigravity + Firebase. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/VN9uQPNJ5XA/maxresdefault.jpg"
+    },
+    {
+      "id": "2SDXjSWLD1w",
+      "title": "Project 88 : I Built an AutoCorrect System in Python (Like Grammarly!) | NLP | NLTK",
+      "youtube_url": "https://www.youtube.com/embed/2SDXjSWLD1w",
+      "github_repo": "https://github.com/Chando0185/I_Built_an_AutoCorrect_System_in_Python_Like_Grammarly",
+      "summary": "Hands-on project: Project 88 : I Built an AutoCorrect System in Python (Like Grammarly!) | NLP | NLTK. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/2SDXjSWLD1w/maxresdefault.jpg"
+    },
+    {
+      "id": "_CjhFrweZaI",
+      "title": "Project 89 : Stock Price Prediction Using LSTM in Python | DL Project with Keras & TensorFlow",
+      "youtube_url": "https://www.youtube.com/embed/_CjhFrweZaI",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Flight_Price_Prediction",
+      "summary": "Hands-on project: Project 89 : Stock Price Prediction Using LSTM in Python | DL Project with Keras & TensorFlow. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/_CjhFrweZaI/maxresdefault.jpg"
+    },
+    {
+      "id": "mcg-3PtSO94",
+      "title": "Project 90: Fake News Detection Using Deep Learning | CNN + LSTM + GloVe",
+      "youtube_url": "https://www.youtube.com/embed/mcg-3PtSO94",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/IPL_Player_Detection",
+      "summary": "Hands-on project: Project 90: Fake News Detection Using Deep Learning | CNN + LSTM + GloVe. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/mcg-3PtSO94/maxresdefault.jpg"
+    },
+    {
+      "id": "jjrHvD08cK4",
+      "title": "Project 91 : Build a TED Talk Recommender System in Python | Machine Learning Project Step-by-Step",
+      "youtube_url": "https://www.youtube.com/embed/jjrHvD08cK4",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Movie%20Recommender%20System%20Using%20Python",
+      "summary": "Hands-on project: Project 91 : Build a TED Talk Recommender System in Python | Machine Learning Project Step-by-Step. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/jjrHvD08cK4/maxresdefault.jpg"
+    },
+    {
+      "id": "9mMoQ0h3HIE",
+      "title": "Project 92 : Disease Prediction System Using Machine Learning | SVM, Random Forest, Ensemble Voting",
+      "youtube_url": "https://www.youtube.com/embed/9mMoQ0h3HIE",
+      "github_repo": "https://github.com/Chando0185/Multiverse_of_100-_data_science_project_series/blob/main/Kidney%20Disease%20Prediction%20Using%20ML",
+      "summary": "Hands-on project: Project 92 : Disease Prediction System Using Machine Learning | SVM, Random Forest, Ensemble Voting. Part of the Multiverse of 100+ Data Science Project Series by Knowledge Doctor.",
+      "docs": "https://youtube.com/playlist?list=PLWyN7K28ZraQi1_7ILgiKAiY_FmGeQWbI",
+      "thumbnail": "https://img.youtube.com/vi/9mMoQ0h3HIE/maxresdefault.jpg"
+    }
+  ]
+}
